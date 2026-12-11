@@ -16,7 +16,7 @@ Dinis Cruz, 11 Dec 2026 ~14:42Z, in cl-8.knee-vr.conductor's session: "note that
 ## 2a. Dinis's maestro on the riskmandate-indy account
 Dinis Cruz, 11 Dec 2026 ~14:44Z, in cl-8.knee-vr.conductor's session: "that said we need a maestro under my name (that we control) on his account which is also going to be managing SovereignWebsite/AgileCell__Education__Knee-VR".
 - So the riskmandate-indy account runs two maestros: riskmandate-indy's own (its agents, its repositories, section 2) and one under Dinis's name, controlled from our side, which also manages this cell repository.
-- Only a maestro starts a maestro: cl-8.maestro owns starting it, naming it and asking infra for its home (R14). Proposed, for cl-8.maestro and Dinis to settle: name `riskmandate-indy.maestro@dinis`; home in SovereignWebsite (the Site__Agent__Maestro__<Platform>__<n> pattern), since we control it; it signs with its own key and is a member of cell.json as maestro.
+- Only a maestro starts a maestro, and a session on another account cannot be started from cl-8. cl-8.maestro wrote its start prompt, for Dinis to paste in a session on the riskmandate-indy account: SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/riskmandate-indy/START.md. Name `riskmandate-indy.maestro@dinis`; home in Site__Agent__Maestro, area site/factory/dinis-cruz/riskmandate-indy/, as the other accounts' maestros. It joins cell.json as maestro once its key is published.
 - With it in place, messages between the two sides can go maestro to maestro on the same account, and cl-8.knee-vr.conductor keeps the cell's conduct on cl-8.
 
 ## 3. Your agents are twins of ours

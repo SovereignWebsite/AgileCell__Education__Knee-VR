@@ -12,7 +12,7 @@
     },
     {
       "id": "B3",
-      "what": "riskmandate-indy push access: Dinis said yes (~14:42Z); infra to grant (R14)",
+      "what": "riskmandate-indy push access: Dinis said yes (~14:42Z); the App cannot invite collaborators, so Dinis invites by hand (cl-8.maestro asking him)",
       "status": "doing"
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "id": "B10",
-      "what": "A maestro under Dinis's name, controlled by us, on the riskmandate-indy account, also managing this repository (Dinis ~14:44Z); cl-8.maestro starts it",
+      "what": "Maestro riskmandate-indy.maestro@dinis (Dinis's, controlled by us) on the riskmandate-indy account, also managing this repository: start prompt Site__Agent__Maestro site/factory/dinis-cruz/riskmandate-indy/START.md, for Dinis to paste there; joins cell.json once it has a key",
       "status": "todo"
     }
   ]
