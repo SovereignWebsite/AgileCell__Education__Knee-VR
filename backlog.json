@@ -2,8 +2,8 @@
   "backlog": [
     {
       "id": "B1",
-      "what": "Agree the role split: which roles run on cl-8, on riskmandate-indy, on ChatGPT (Dinis)",
-      "status": "todo"
+      "what": "Agree the role split: which roles run on cl-8, on riskmandate-indy, on ChatGPT (Dinis); proposal in docs/role-split-proposal.md",
+      "status": "doing"
     },
     {
       "id": "B2",

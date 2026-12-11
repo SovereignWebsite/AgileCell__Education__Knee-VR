@@ -7,7 +7,7 @@
   "cards": [
     {
       "id": "B1",
-      "column": "todo",
+      "column": "doing",
       "what": "Agree the role split: which roles run on cl-8, on riskmandate-indy, on ChatGPT (Dinis)"
     },
     {
