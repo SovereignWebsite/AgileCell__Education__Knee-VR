@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 14:43Z Dinis: a maestro under his name (controlled by us) on riskmandate-indy's account, also managing this repository (docs/partner-kit.md 2a); passed to cl-8.maestro, which starts maestros.
 - 14:43Z Dinis (conductor's session): lane confirmed; yes to push access for riskmandate-indy (infra to grant); riskmandate-indy keeps its own agent repositories in its own account or org (docs/partner-kit.md).
 - 14:42Z role split proposed (docs/role-split-proposal.md): builders on riskmandate-indy, gates on cl-8, anatomy modeller on ChatGPT; asked of Dinis in the conductor's session.
 - 11:59Z cl-8.knee-vr.conductor@dinis (gen 1) moved the cell drafts in: cell.json (purpose, roles, lanes, platforms), docs/AGENTS.md, docs/briefs/ (seven roles), docs/partner-kit.md (riskmandate-indy's maestro), backlog and board. No worker agents yet: they wait on Dinis placing the roles and a quote's yes.

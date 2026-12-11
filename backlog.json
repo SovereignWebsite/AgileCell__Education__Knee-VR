@@ -44,6 +44,11 @@
       "id": "B9",
       "what": "Root AGENTS.md pointing to docs/AGENTS.md, and CLAUDE.md lines for this cell (needs Dinis's yes under the ABP)",
       "status": "todo"
+    },
+    {
+      "id": "B10",
+      "what": "A maestro under Dinis's name, controlled by us, on the riskmandate-indy account, also managing this repository (Dinis ~14:44Z); cl-8.maestro starts it",
+      "status": "todo"
     }
   ]
 }

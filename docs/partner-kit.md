@@ -13,6 +13,12 @@ Dinis Cruz, 11 Dec 2026 ~14:42Z, in cl-8.knee-vr.conductor's session: "note that
 - Your maestro makes its own signing key in its own home, publishes the public half in its first commit, and signs every commit after.
 - Your maestro starts your conductor for this cell, and only your conductor starts your cell agents (parent rule).
 
+## 2a. Dinis's maestro on the riskmandate-indy account
+Dinis Cruz, 11 Dec 2026 ~14:44Z, in cl-8.knee-vr.conductor's session: "that said we need a maestro under my name (that we control) on his account which is also going to be managing SovereignWebsite/AgileCell__Education__Knee-VR".
+- So the riskmandate-indy account runs two maestros: riskmandate-indy's own (its agents, its repositories, section 2) and one under Dinis's name, controlled from our side, which also manages this cell repository.
+- Only a maestro starts a maestro: cl-8.maestro owns starting it, naming it and asking infra for its home (R14). Proposed, for cl-8.maestro and Dinis to settle: name `riskmandate-indy.maestro@dinis`; home in SovereignWebsite (the Site__Agent__Maestro__<Platform>__<n> pattern), since we control it; it signs with its own key and is a member of cell.json as maestro.
+- With it in place, messages between the two sides can go maestro to maestro on the same account, and cl-8.knee-vr.conductor keeps the cell's conduct on cl-8.
+
 ## 3. Your agents are twins of ours
 Same roles, same lanes, same briefs (docs/briefs/ in the cell repository); only the account part of the name changes:
 - `riskmandate-indy.knee-vr.conductor` and `riskmandate-indy.knee-vr.<role>` (the owner suffix after @ as riskmandate-indy's maestro sets it) for role in learning-design, xr-dev, anatomy-modeller, med-ed-reviewer, qa, security.
