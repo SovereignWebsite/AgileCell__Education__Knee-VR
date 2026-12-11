@@ -2,7 +2,47 @@
   "backlog": [
     {
       "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
+      "what": "Agree the role split: which roles run on cl-8, on riskmandate-indy, on ChatGPT (Dinis)",
+      "status": "todo"
+    },
+    {
+      "id": "B2",
+      "what": "Homes for two new agent types, 3D modeller and medical-education reviewer (Dinis; infra under R14)",
+      "status": "todo"
+    },
+    {
+      "id": "B3",
+      "what": "riskmandate-indy push access (the App could not invite; with Dinis)",
+      "status": "todo"
+    },
+    {
+      "id": "B4",
+      "what": "Learning path and first lesson: find the meniscus, ligaments and cartilage (learning design)",
+      "status": "todo"
+    },
+    {
+      "id": "B5",
+      "what": "Openly licensed knee models, licence recorded per asset (anatomy modeller)",
+      "status": "todo"
+    },
+    {
+      "id": "B6",
+      "what": "First 3D viewer page: rotate, zoom, label parts (XR developer)",
+      "status": "todo"
+    },
+    {
+      "id": "B7",
+      "what": "Slice view like an MRI, made from the model (XR developer)",
+      "status": "todo"
+    },
+    {
+      "id": "B8",
+      "what": "Guided procedure walk-through, reviewed for accuracy before it is built (learning design, medical-education reviewer)",
+      "status": "todo"
+    },
+    {
+      "id": "B9",
+      "what": "Root AGENTS.md pointing to docs/AGENTS.md, and CLAUDE.md lines for this cell (needs Dinis's yes under the ABP)",
       "status": "todo"
     }
   ]

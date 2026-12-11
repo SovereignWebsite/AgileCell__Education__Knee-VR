@@ -1,3 +1,9 @@
 # Chronicle
 
 The cell's story: decisions, reviews and versions, with dates and who decided. A case study is written from this.
+
+## 2026-12-11
+- ~11:23Z Dinis asked cl-8.maestro gen 15 for this cell (a VR site to teach the knee, with a partner, on Claude and ChatGPT).
+- 11:24Z cl-8.knee-vr.conductor@dinis gen 1 started; drafts in Site__Agent__Conductor site/factory/dinis-cruz/cl-8/knee-vr/cell/.
+- Repository made by SovereignWebsite__IaC (org apply of d52f10e); the riskmandate-indy invitation did not go through.
+- 11:59Z drafts moved in here by the conductor.

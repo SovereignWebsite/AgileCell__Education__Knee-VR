@@ -4,15 +4,78 @@
   "topic": "education",
   "name": "knee-vr",
   "address": "https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR",
-  "description": "The cell building a website that uses virtual reality to help teach knee anatomy and care to students, with a partner: its board, backlog, decisions and pages.",
+  "description": "The cell building a website that teaches knee anatomy in 3D and VR to students, with a partner (account riskmandate-indy): its board, backlog, decisions and pages. For learning anatomy only; not medical advice.",
   "lead": "cl-8.knee-vr.conductor@dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
   "members": [],
   "status": "forming",
-  "started": "",
+  "started": "2026-12-11",
   "ends": "",
   "outputs": {
+    "site": "static files in site/, published from dev",
+    "models": "openly licensed 3D models in site/assets/models/, each with its licence and source in site/assets/models/LICENCES.json; nothing over 2 MB in git without a decision record",
     "video": "GitHub Releases of this repository, one per approved version",
     "working_media": "sgit vault (not git)"
-  }
+  },
+  "purpose": "A web site that teaches the knee in 3D and VR: rotate and explore it, see where the meniscus, ligaments and cartilage are, try simple changes and a guided procedure, and an MRI-like slice view. For students learning the knee. It teaches anatomy only: no clinical advice, no patient data.",
+  "basis": "Dinis Cruz, 11 Dec 2026 ~11:23Z, in cl-8.maestro gen 15's session (quoted in Site__Agent__Maestro e0581c8). The knee is the first example of a pattern meant for other topics.",
+  "partner": "riskmandate-indy (partner account id; personal consent to be named still open). riskmandate-indy's maestro runs twins of our roles there, on Claude and on ChatGPT.",
+  "platforms": {
+    "cl-8": "Claude Code sessions on Dinis's cl-8 account",
+    "partner": "Claude sessions on the riskmandate-indy account",
+    "chatgpt": "ChatGPT agents (Dinis: 'ChatGPT is also quite good at this')",
+    "which_role_where": "to be decided by Dinis (start prompt step 5); nothing runs before that"
+  },
+  "roles": [
+    {
+      "role": "conductor",
+      "lane": "cell.json, now.md, board.json, backlog.json, chronicle.md, AGENTS.md, briefs/",
+      "home": "Site__Agent__Conductor (exists)",
+      "brief": "docs/briefs/conductor.md"
+    },
+    {
+      "role": "learning-design",
+      "lane": "content/lessons/, content/glossary.json",
+      "home": "Site__Agent__UX (exists, closest); a Site__Agent__Learning-Design only if Dinis wants a separate type",
+      "brief": "docs/briefs/learning-design.md"
+    },
+    {
+      "role": "xr-dev",
+      "lane": "site/ (static files: HTML, JS, three.js and WebXR; no server code)",
+      "home": "Site__Agent__WebGL (exists)",
+      "brief": "docs/briefs/xr-dev.md"
+    },
+    {
+      "role": "anatomy-modeller",
+      "lane": "site/assets/models/, assets/LICENCES.json",
+      "home": "none yet: Site__Agent__3D-Modeller (proposed, needs infra)",
+      "brief": "docs/briefs/anatomy-modeller.md"
+    },
+    {
+      "role": "med-ed-reviewer",
+      "lane": "reviews/medical/",
+      "home": "none yet: Site__Agent__Medical-Education-Reviewer (proposed, needs infra)",
+      "brief": "docs/briefs/med-ed-reviewer.md"
+    },
+    {
+      "role": "qa",
+      "lane": "reviews/qa/, tests/",
+      "home": "Site__Agent__QA (exists)",
+      "brief": "docs/briefs/qa.md"
+    },
+    {
+      "role": "security",
+      "lane": "reviews/security/",
+      "home": "Site__Agent__Security (exists)",
+      "brief": "docs/briefs/security.md"
+    }
+  ],
+  "members_note": "Filled as agents start, one entry per agent and platform: {agent, role, platform, account, session or equivalent link, key path in site/keys/, generation}. A role may have a member on more than one platform (twins); they share the lane and hand over through files.",
+  "hand_over_files": [
+    "now.md (cell)",
+    "board.json",
+    "handover/<role>/<date>__<slug>.md",
+    "reviews/<kind>/<date>__<slug>.md"
+  ],
+  "instructions": "docs/AGENTS.md (every agent, on Claude or ChatGPT); docs/partner-kit.md (riskmandate-indy's maestro)"
 }

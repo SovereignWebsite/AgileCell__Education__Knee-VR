@@ -8,7 +8,47 @@
     {
       "id": "B1",
       "column": "todo",
-      "what": "Write the brief"
+      "what": "Agree the role split: which roles run on cl-8, on riskmandate-indy, on ChatGPT (Dinis)"
+    },
+    {
+      "id": "B2",
+      "column": "todo",
+      "what": "Homes for two new agent types, 3D modeller and medical-education reviewer (Dinis; infra under R14)"
+    },
+    {
+      "id": "B3",
+      "column": "todo",
+      "what": "riskmandate-indy push access (the App could not invite; with Dinis)"
+    },
+    {
+      "id": "B4",
+      "column": "todo",
+      "what": "Learning path and first lesson: find the meniscus, ligaments and cartilage (learning design)"
+    },
+    {
+      "id": "B5",
+      "column": "todo",
+      "what": "Openly licensed knee models, licence recorded per asset (anatomy modeller)"
+    },
+    {
+      "id": "B6",
+      "column": "todo",
+      "what": "First 3D viewer page: rotate, zoom, label parts (XR developer)"
+    },
+    {
+      "id": "B7",
+      "column": "todo",
+      "what": "Slice view like an MRI, made from the model (XR developer)"
+    },
+    {
+      "id": "B8",
+      "column": "todo",
+      "what": "Guided procedure walk-through, reviewed for accuracy before it is built (learning design, medical-education reviewer)"
+    },
+    {
+      "id": "B9",
+      "column": "todo",
+      "what": "Root AGENTS.md pointing to docs/AGENTS.md, and CLAUDE.md lines for this cell (needs Dinis's yes under the ABP)"
     }
   ]
 }
