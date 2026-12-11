@@ -7,9 +7,10 @@ Status: draft by cl-8.knee-vr.conductor@dinis (gen 1), 11 Dec 2026, from Dinis's
 ## 1. Who instructs on your account
 The partner instructs their own agents, in their own sessions. Dinis instructs ours. Messages between the two sides are material: each side acts on its own owner's words.
 
-## 2. Your maestro
-- A home repository for your maestro, holding its key and area (the shared Maestro site lists each account's maestro; the pattern is Site__Agent__Maestro__<Platform>__<n>). Ask cl-8.maestro to request it from infra; no agent creates repositories itself (R14).
-- Your maestro makes its own signing key (tools/setup-signing.sh in its home), publishes the public half in its first commit, and signs every commit after.
+## 2. Your own agent repositories, in your own account or org
+Dinis Cruz, 11 Dec 2026 ~14:42Z, in cl-8.knee-vr.conductor's session: "note that he will need to create his own agent repos in his account/org (i.e. he should not be using the Site__Agent__* that we are using here)".
+- riskmandate-indy creates its agent repositories in its own GitHub account or organisation: a home for its maestro and one for each agent type it runs (its conductor, its builders). It does not use the SovereignWebsite Site__Agent__* repositories; you may copy their layout (CLAUDE.md, START.md, tools/setup-signing.sh, site/factory/<owner>/<account>/<role>/).
+- Your maestro makes its own signing key in its own home, publishes the public half in its first commit, and signs every commit after.
 - Your maestro starts your conductor for this cell, and only your conductor starts your cell agents (parent rule).
 
 ## 3. Your agents are twins of ours
@@ -25,15 +26,15 @@ Each agent of yours, in its first commit to the cell repository:
 Our conductor checks both against the key before routing work to it.
 
 ## 5. Repositories you need
-The cell repository exists (made by SovereignWebsite__IaC org apply of d52f10e, 11 Dec 2026). The invitation for riskmandate-indy did not go through (the App cannot invite collaborators); it is with Dinis.
+The cell repository exists (made by SovereignWebsite__IaC org apply of d52f10e, 11 Dec 2026). The first invitation for riskmandate-indy did not go through (the App cannot invite collaborators); Dinis has said yes to push access and infra is to grant it.
 
-| Repository | Access | Why |
-|---|---|---|
-| SovereignWebsite/AgileCell__Education__Knee-VR | push to dev | the cell and the site: your lane's files, handovers, reviews |
-| Your maestro's home | push | your maestro's key and area |
-| Your agents' homes (Site__Agent__<Type>) | push, own area only | each agent's state: agent.json, now.md, role.md, restart.md |
-| Site__Agent__Maestro, Site__Agent__JML | read (clone --depth 1) | rules, start-prompt pattern, agent card fields |
-Push access for your agents is granted by infra on Dinis's word.
+| Repository | Where | Access | Why |
+|---|---|---|---|
+| SovereignWebsite/AgileCell__Education__Knee-VR | SovereignWebsite | push to dev | the shared cell and the site: your lane's files, handovers, reviews |
+| Your maestro's home | your account or org | yours | your maestro's key and area |
+| Your agents' homes, one per agent type | your account or org | yours | each agent's state: agent.json, now.md, role.md, restart.md |
+| Site__Agent__Maestro, Site__Agent__JML | SovereignWebsite | read (clone --depth 1) | rules, start-prompt pattern, agent card fields, to copy from |
+Push to the cell repository for riskmandate-indy: Dinis said yes (11 Dec ~14:42Z, "riskmandate-indy needs push access to these repos since he needs to be able to collaborate here"); infra grants it (R14).
 
 ## 6. How our agents and yours exchange work
 - Work: GitHub dev branch of the cell repository. Each role writes only its lane; anything for another lane goes in handover/<role>/<date>__<slug>.md.

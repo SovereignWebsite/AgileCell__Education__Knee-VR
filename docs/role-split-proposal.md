@@ -23,7 +23,7 @@ The partner account builds the product; cl-8 keeps the gates (accuracy, security
 
 ## What follows from it
 - New agent-type homes: Site__Agent__Medical-Education-Reviewer is needed (a cl-8 role). Site__Agent__3D-Modeller can wait: a ChatGPT modeller keeps its state in this repository (handover/anatomy-modeller/) through the conductor, until Dinis wants it to have a home.
-- riskmandate-indy needs push to this repository (the invitation failed; with Dinis) before its builders start.
+- riskmandate-indy needs push to this repository before its builders start: Dinis said yes (~14:42Z); infra grants it. Its conductor and builders keep their homes in riskmandate-indy's own account or org, not in SovereignWebsite Site__Agent__* (Dinis, ~14:42Z).
 - First start on cl-8: med-ed-reviewer, once the first lesson draft exists (backlog B4), after a quote and Dinis's yes.
 
 ## Asked of Dinis
