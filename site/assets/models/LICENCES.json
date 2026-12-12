@@ -1,0 +1,25 @@
+[
+  {
+    "asset": "knee.glb",
+    "name": "Left knee, modified surface extract of the SPL Knee Atlas (September 2016)",
+    "author": "Jen Richolt, Marianna Jakab and Ron Kikinis, Surgical Planning Laboratory",
+    "source": "https://www.openanatomy.org/atlas-pages/atlas-spl-knee.html",
+    "archive": "https://www.openanatomy.org/atlases/nac/knee-2016-09.zip",
+    "licence": "3D Slicer Contribution and Software License Agreement v1.0, Part B",
+    "licence_url": "https://www.openanatomy.org/atlas-pages/slicer-license.html",
+    "notice": "SPL-LICENCE.txt",
+    "retrieved": "2026-12-12",
+    "changes": "Used only public atlas VTK surfaces. Retained largest components, filtered and decimated the geometry, reoriented with Y up and Z anterior, converted millimetres to metres and baked approximate ambient occlusion into vertex colours. Named each glTF mesh. Colours, hinge motion, layer separations and cross-sections are illustrations added by the viewer.",
+    "derived_classroom_artwork": {
+      "files": ["../../classroom/plates.js", "../../classroom/background/room-{0,12,24,36,48,60,72}.webp"],
+      "changes": "Projected selected surfaces of the modified knee.glb orthographically to create simplified outlines for the anterior knee and tibial plateau teaching diagrams. The seven rendered classroom backdrops include the two diagrams on the wall boards. The same SPL licence and attribution apply to those diagrams wherever they appear."
+    },
+    "source_model_numbers": {
+      "femur": 95, "tibia": 96, "fibula": 97, "patella": 98,
+      "acl": 31, "pcl": 32, "lcl": 33, "mcl": 34, "patellar": 35,
+      "biceps": 42, "popliteus": 44,
+      "lateral": 81, "medial": 82, "femoral": 83, "outer": 84,
+      "inner": 85, "kneecap": 86
+    }
+  }
+]

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Anatomy classroom | Knee VR</title>
+  <meta name="description" content="Study a floating left knee in a virtual anatomy classroom. Rotate the specimen, explore its layers and adjust flexion in a browser or headset.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Knee VR">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/">
+  <meta property="og:title" content="Anatomy classroom | Knee VR">
+  <meta property="og:description" content="Study a floating left knee in a virtual anatomy classroom. Rotate the specimen, explore its layers and adjust flexion in a browser or headset.">
+  <meta property="og:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Knee VR anatomy education">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Anatomy classroom | Knee VR">
+  <meta name="twitter:description" content="Study a floating left knee in a virtual anatomy classroom. Rotate the specimen, explore its layers and adjust flexion in a browser or headset.">
+  <meta name="twitter:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
+  <link rel="canonical" href="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/">
+  <link rel="stylesheet" href="classroom.css">
+  <script type="module" src="classroom.js"></script>
+</head>
+<body>
+  <a class="skip" href="#roomCanvas">Skip to the classroom</a>
+  <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-room" viewBox="0 0 24 24"><path d="M3 20V7l9-4 9 4v13l-9-4-9 4Zm9-17v13m-9 4h18"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2.8 8.5 4.7v9L12 21.2l-8.5-4.7v-9L12 2.8Zm-8.5 4.7L12 12l8.5-4.5M12 12v9"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.6 2.6 0 1 1 4.1 2.1c-1.2.7-1.6 1.3-1.6 2.4m0 3h.01"/></symbol>
+    <symbol id="i-vr" viewBox="0 0 24 24"><path d="M5.7 5.5h12.6c1.8 0 2.8 1.2 3.1 3l.9 6.2c.3 2.1-.7 3.8-2.9 3.8h-2.7c-1.6 0-2.3-.8-3.2-2.1l-.5-.8a1.1 1.1 0 0 0-2 0l-.5.8c-.9 1.3-1.6 2.1-3.2 2.1H4.6c-2.2 0-3.2-1.7-2.9-3.8l.9-6.2c.3-1.8 1.3-3 3.1-3Z"/><path d="M7.3 10.7v1m9.4-1v1"/></symbol>
+    <symbol id="i-crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/><circle cx="12" cy="12" r="1.3"/></symbol>
+    <symbol id="i-orbit" viewBox="0 0 24 24"><path d="M19.4 7.5a5.7 5.7 0 0 0-.6-3.8c-1.9-2.4-6.5-.6-10.4 4S2.9 18 4.8 20.2s6.9.4 10.7-4.2a24 24 0 0 0 3.4-5.1"/><ellipse cx="12" cy="12" rx="10.2" ry="4.1" transform="rotate(11 12 12)"/><circle cx="12" cy="12" r="1.3"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 9.5 5 5 5-5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 6v5h5m-5-.1a8 8 0 1 1 .5 5.4"/></symbol>
+    <symbol id="i-explode" viewBox="0 0 24 24"><path d="m12 2.6 8.5 4.5-8.5 4.5-8.5-4.5L12 2.6Zm-8.5 9.2 8.5 4.6 8.5-4.6m-17 4.7L12 21l8.5-4.5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M3 6h7m5 0h6M3 12h11m5 0h2M3 18h3m5 0h10"/><circle cx="12.5" cy="6" r="2.5"/><circle cx="16.5" cy="12" r="2.5"/><circle cx="8.5" cy="18" r="2.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 4.5v15l11-7.5L8 4.5Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5v14m10-14v14" stroke-width="4.5"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M7 13V7a1.4 1.4 0 0 1 2.8 0v3.4-6a1.4 1.4 0 0 1 2.8 0v6-4.8a1.4 1.4 0 0 1 2.8 0v5.2-3a1.4 1.4 0 0 1 2.8 0V15c0 3.7-1.7 5.8-5.2 5.8h-1.2c-2.1 0-3.7-1.5-5.1-3.6l-2.9-4.5c-.9-1.6.7-2.7 1.8-1.6L7 13Z"/></symbol>
+    <symbol id="i-pointer" viewBox="0 0 24 24"><path d="m5 3 5.8 16.9 2.7-6.4 6.5-2.9L5 3Zm9.1 11.1 5.7 5.7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+  </svg>
+  <header class="app-bar">
+    <a class="brand" href="../explore/" aria-label="Knee VR explorer">
+      <svg class="brand-symbol" viewBox="0 0 40 42" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 2 37 11.5 20 21 3 11.5Z" fill="currentColor" fill-opacity=".16"/>
+        <path d="M3 11.5v18.7L20 40l17-9.8V11.5M20 40V21M11.5 16.25V26L20 31l8.5-5v-9.75M3 30.2l8.5-4.2m17 0 8.5 4.2M20 2v9.5L11.5 16.25m8.5-4.75 8.5 4.75"/>
+      </svg>
+      <span>Knee <b>VR</b></span>
+    </a>
+    <nav class="module-nav" aria-label="Learning spaces">
+      <a class="nav-current" href="#roomCanvas" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-room"/></svg>Classroom</a>
+      <a href="replay.html"><span>MRI walkthrough</span></a>
+      <a class="explorer-link" href="../explore/"><svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg><span>3D explorer</span></a>
+    </nav>
+    <div class="bar-actions">
+      <button id="help" class="bar-help" type="button" aria-label="Help and controls" title="Help and controls"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg></button>
+      <button id="vr" class="vr-button" type="button"><svg class="icon" aria-hidden="true"><use href="#i-vr"/></svg><span id="vrLabel">VR setup</span></button>
+    </div>
+  </header>
+  <main class="room" id="roomStage" aria-label="Virtual anatomy classroom">
+    <div id="roomFallback" aria-hidden="true"></div>
+    <canvas id="roomCanvas" tabindex="0" aria-label="Floating left knee. Drag the knee or use the arrow keys to rotate it. Use Shift and the left or right arrow to turn around the room. Plus and minus zoom. Home resets the view."></canvas>
+    <div class="room-shade" aria-hidden="true"></div>
+    <div class="title-block">
+      <p class="specimen-meta"><svg class="icon" aria-hidden="true"><use href="#i-crosshair"/></svg>Left knee <span aria-hidden="true"></span> 17 structures</p>
+      <h1>Anatomy classroom</h1>
+    </div>
+    <div class="view-picker">
+      <svg class="icon" aria-hidden="true"><use href="#i-orbit"/></svg>
+      <label for="roomView" class="visually-hidden">Camera view</label>
+      <select id="roomView">
+        <option value="room">Room view</option>
+        <option value="room-left">Room left</option>
+        <option value="room-right">Room right</option>
+        <option value="front">Front view</option>
+        <option value="lateral">Lateral view</option>
+        <option value="posterior">Posterior view</option>
+      </select>
+      <svg class="icon chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+    </div>
+    <div class="camera-controls" role="group" aria-label="Camera controls">
+      <button id="zoomIn" type="button" aria-label="Zoom in" title="Zoom in"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
+      <button id="zoomOut" type="button" aria-label="Zoom out" title="Zoom out"><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></button>
+      <button id="resetView" type="button" aria-label="Reset view" title="Reset view"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg></button>
+    </div>
+    <p class="loading" role="status" id="loading">Opening classroom…</p>
+    <section id="partCard" class="floating-panel part-card" hidden aria-labelledby="partName">
+      <div class="panel-heading">
+        <p id="partLayer" class="layer-name">Structure</p>
+        <button type="button" class="close" id="closePart" title="Close structure details" aria-label="Close structure details"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <h2 id="partName">Selected structure</h2>
+      <p id="partDescription" class="part-description"></p>
+    </section>
+    <section id="layersPanel" class="floating-panel layers-panel" hidden aria-labelledby="layersTitle">
+      <div class="panel-heading">
+        <h2 id="layersTitle">Anatomy layers</h2>
+        <button type="button" id="closeLayers" class="close" aria-label="Close anatomy layers" title="Close anatomy layers"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="layer-list">
+        <label><i class="swatch bone"></i>Bones<input type="checkbox" data-layer="bones" checked></label>
+        <label><i class="swatch cartilage"></i>Cartilage<input type="checkbox" data-layer="cartilage" checked></label>
+        <label><i class="swatch menisci"></i>Menisci<input type="checkbox" data-layer="menisci" checked></label>
+        <label><i class="swatch ligaments"></i>Ligaments<input type="checkbox" data-layer="ligaments" checked></label>
+        <label><i class="swatch tendons"></i>Tendons<input type="checkbox" data-layer="tendons" checked></label>
+      </div>
+      <label for="partSelect" class="part-label">Inspect a structure</label>
+      <div class="part-select">
+        <select id="partSelect"><option value="">Choose a structure</option></select>
+        <svg class="icon chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+      </div>
+      <button id="restoreLayers" type="button" class="restore"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg>Restore layers</button>
+    </section>
+    <div class="dock">
+      <div class="control-deck">
+        <div class="assembly" role="group" aria-label="Model assembly">
+          <button type="button" id="intact" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg>Intact</button>
+          <button type="button" id="exploded" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-explode"/></svg>Exploded</button>
+        </div>
+        <div class="flexion">
+          <button type="button" id="play" class="play-button" aria-pressed="false" aria-label="Play flexion" title="Play or pause flexion"><svg class="icon play" aria-hidden="true"><use href="#i-play"/></svg><svg class="icon pause" aria-hidden="true"><use href="#i-pause"/></svg></button>
+          <label for="flexion">Flexion</label>
+          <input type="range" id="flexion" min="0" max="90" step="1" value="0">
+          <output for="flexion" id="flexionValue">0°</output>
+        </div>
+        <button type="button" id="layersButton" class="layers-button" aria-expanded="false" aria-controls="layersPanel"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>Layers</button>
+      </div>
+      <p class="gesture-hint"><span><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg>Drag to rotate</span><i></i><span><svg class="icon" aria-hidden="true"><use href="#i-pointer"/></svg>Select a structure to inspect</span></p>
+    </div>
+  </main>
+  <footer class="edu-footer">
+    <span>For learning anatomy only; not medical advice.</span>
+    <a href="../assets/models/SPL-LICENCE.txt">Model credits</a>
+  </footer>
+  <dialog id="helpDialog" aria-labelledby="helpTitle">
+    <div class="dialog-heading">
+      <h2 id="helpTitle">Classroom controls</h2>
+      <button type="button" id="closeHelp" class="close" aria-label="Close help"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <p>Drag the floating knee to rotate it, or drag the room to change your viewing angle. Scroll or pinch to zoom. Select a structure to inspect it.</p>
+    <ul>
+      <li>Use <strong>Exploded</strong> to separate the structures.</li>
+      <li>Move the <strong>Flexion</strong> slider or press play to see an illustrative bend.</li>
+      <li>Open <strong>Layers</strong> to hide tissues or choose a structure by name.</li>
+    </ul>
+    <p>Focus the classroom with Tab. Arrow keys rotate the knee. Use Shift with the left or right arrow to move around the room, + or − to zoom, and Home to reset the view.</p>
+    <p class="dialog-note">Model adapted from the <a href="https://www.openanatomy.org/atlas-pages/atlas-spl-knee.html">SPL Knee Atlas</a>. Motion and separation are illustrative. <a href="../assets/models/SPL-LICENCE.txt">Attribution and licence</a></p>
+  </dialog>
+  <dialog id="vrDialog" aria-labelledby="vrTitle">
+    <div class="dialog-heading">
+      <h2 id="vrTitle">Using a headset</h2>
+      <button type="button" id="closeVR" class="close" aria-label="Close headset information"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <p id="vrMessage">Open the classroom in a compatible headset browser and choose Enter VR.</p>
+  </dialog>
+</body>
+</html>

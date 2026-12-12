@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Knee MRI walkthrough | Knee VR</title>
+  <meta name="description" content="Follow a clinician’s knee MRI walkthrough with an interactive 3D atlas and simulated axial, sagittal and coronal sections.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Knee VR">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/replay.html">
+  <meta property="og:title" content="Knee MRI walkthrough | Knee VR">
+  <meta property="og:description" content="Follow a clinician’s knee MRI walkthrough with an interactive 3D atlas and simulated axial, sagittal and coronal sections.">
+  <meta property="og:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Knee VR anatomy education">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Knee MRI walkthrough | Knee VR">
+  <meta name="twitter:description" content="Follow a clinician’s knee MRI walkthrough with an interactive 3D atlas and simulated axial, sagittal and coronal sections.">
+  <meta name="twitter:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
+  <link rel="canonical" href="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/replay.html">
+  <link rel="stylesheet" href="classroom.css">
+  <link rel="stylesheet" href="replay.css">
+  <script type="module" src="replay.js"></script>
+</head>
+<body class="replay">
+  <a class="skip" href="#walkthrough">Skip to the walkthrough</a>
+  <header class="app-bar replay-bar">
+    <a class="brand" href="./">
+      <svg class="brand-symbol" viewBox="0 0 40 42" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 2 37 11.5 20 21 3 11.5Z" fill="currentColor" fill-opacity=".16"/>
+        <path d="M3 11.5v18.7L20 40l17-9.3V11.5M20 40V21M11.5 16.25V26L20 31l8.5-5v-9.75M3 30.2l8.5-4.2m17 0 8.5 4.2M20 2v9.5L11.5 16.25m8.5-4.75 8.5 4.75"/>
+      </svg>
+      <span>Knee <b>VR</b></span>
+    </a>
+    <nav class="module-nav" aria-label="Learning spaces">
+      <a href="./">Classroom</a>
+      <a href="../explore/">3D explorer</a>
+    </nav>
+  </header>
+  <main id="walkthrough">
+    <div class="replay-heading">
+      <h1>Knee MRI walkthrough</h1>
+      <p>Follow the doctor’s explanation on the classroom knee. The scan shows a right knee. The 3D atlas shows a representative left knee.</p>
+    </div>
+    <div class="replay-grid">
+      <section class="visual-panel" aria-label="Knee viewer">
+        <div class="visual-bar">
+          <div class="view-switch" role="group" aria-label="Viewer mode">
+            <button id="showModel" type="button" aria-pressed="true">3D model</button>
+            <button id="showSection" type="button" aria-pressed="false">Model section</button>
+          </div>
+          <button id="resetModel" type="button" class="ghost">Reset view</button>
+        </div>
+        <div class="visual-stage">
+          <div id="modelView">
+            <div id="roomFallback" aria-hidden="true"></div>
+            <canvas id="replayModel" tabindex="0" aria-label="Interactive left knee atlas. Drag the knee or use arrow keys to rotate. Scroll or use plus and minus to zoom. Press Home to reset the view."></canvas>
+            <div id="landmarks" aria-hidden="true"></div>
+            <p class="viewer-note" id="modelHint">Drag to rotate the knee</p>
+          </div>
+          <div id="sectionView" hidden>
+            <div class="section-image">
+              <canvas id="replaySection" width="640" height="630" role="img" aria-label="Simulated cross-section from the atlas mesh"></canvas>
+              <p id="sectionDirection" class="viewer-note">Looking up from the foot</p>
+            </div>
+          </div>
+          <p id="replayLoading" class="loading" role="status">Opening the knee atlas…</p>
+        </div>
+        <div class="visual-caption">
+          <p id="viewLabel">Left knee atlas · Illustrative landmarks</p>
+          <label id="sectionControl" for="sectionDepth" hidden>Section depth
+            <input id="sectionDepth" type="range" min="-46" max="48" value="22">
+          </label>
+          <div id="bendControl" class="bend-control" hidden>
+            <label for="replayBend">Illustrative flexion</label>
+            <input id="replayBend" type="range" min="0" max="70" value="0">
+            <output id="bendValue" for="replayBend">0°</output>
+          </div>
+        </div>
+      </section>
+      <section class="replay-rail" aria-labelledby="chapterTitle">
+        <div class="chapter-card">
+          <div id="chapterText" aria-live="polite" aria-atomic="true">
+            <p class="chapter-plane" id="chapterPlane">Axial view</p>
+            <h2 id="chapterTitle">Find the kneecap</h2>
+            <p id="chapterExplanation">The doctor starts with an axial slice, looking up from the foot.</p>
+          </div>
+          <p id="chapterLook" class="look"></p>
+        </div>
+        <div class="replay-controls" role="group" aria-label="Replay controls">
+          <button id="playReplay" type="button" class="play-replay" aria-label="Play replay"><span aria-hidden="true">▶</span> Play</button>
+          <label class="visually-hidden" for="replayTime">Position in the original walkthrough</label>
+          <input id="replayTime" type="range" min="0" max="106" value="0">
+          <span id="timeLabel">0:00 / 1:46</span>
+        </div>
+        <div class="chapter-list" id="chapterList" role="group" aria-label="Chapters"></div>
+      </section>
+    </div>
+    <footer class="replay-footer">
+      <p>For learning anatomy only. The walkthrough paraphrases the doctor, and the atlas sections illustrate anatomy. Consult the written MRI report for the clinical record.</p>
+      <p><a href="../assets/models/SPL-LICENCE.txt">Atlas credits</a><span aria-hidden="true"> · </span><a href="https://www.radiologyinfo.org/en/info/kneemr">Knee MRI reference</a><span aria-hidden="true"> · </span><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints">Knee anatomy reference</a></p>
+    </footer>
+  </main>
+</body>
+</html>
