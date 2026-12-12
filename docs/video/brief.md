@@ -129,8 +129,10 @@ Drafts of the end card and the post descriptions: docs/video/posts.md.
 
 Scope and quote from the services factory (cl-8.services.conductor gen 5, Site__Agent__Conductor 2020067, site/factory/dinis-cruz/cl-8/services/brief-knee-vr-videos.md): proposed F-0039 covers V1 with its 60 s cut, V2, and V3 with its cut (V4 not quoted); studio lead cl-8.services.visualisation (gen 3); narration cl-8.elevenlabs; music cl-8.suno or a licensed track. Agent usage 45 to 80 USD with a stop at 80; ElevenLabs about 1.20 to 2.70 USD; music 20 to 44 Suno credits or a licensed track quoted first. Started: Dinis said yes in cl-8.services.conductor's session, 12 Dec 11:36:26Z ("Yes, start the 3 services. The 3 deliveries, right?"); studio lead cl-8.services.visualisation gen 2.
 
-## 13. Open questions for Dinis
-1. Which ElevenLabs voice (or let cl-8.elevenlabs propose from the voices we already use).
-2. V4 (the MRI walkthrough as its own reel): yes or no.
-3. Which accounts post (Instagram, YouTube), and when.
-4. The budget for the set (quote to come from the studio and ElevenLabs).
+## 13. Answers from Dinis (conductor's session, 12 Dec ~11:40Z)
+"So and yes, it's fine. Don't worry about the cost on these projects because we are covered by the Ultra account and we have plenty of bandwidth here. We're still in 43%, so at the moment we're all good. I think the V4, yes, the V4 the Mara will, yes, version 4. Don't worry about Instagram, we have that sorted in another account."
+1. Voice: Clara V as proposed by cl-8.elevenlabs (Dinis: "it's fine"); cl-8.elevenlabs still needs his yes in its own session.
+2. V4 (the MRI reel): yes; added to F-0039.
+3. Posting: handled by Dinis on another account; this cell delivers the files and the descriptions (docs/video/posts.md).
+4. Budget: no concern (covered by the account Dinis named).
+5. Next version: Dinis's own analysis of his knee (what was injured and what was not working), richer than the original MRI walkthrough, fine to post; to come from Dinis (backlog B19).

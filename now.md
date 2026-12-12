@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 11:39Z Dinis: costs fine; V4 yes; Instagram handled elsewhere; next version from his own analysis of his knee (B19). cl-8.knee-vr.qa gen 1 started by the conductor (session_015gaHddTLvG366C9vA3bMEo, start prompt 9b0586a); medical-education reviewer home asked of infra via cl-8.maestro.
 - 11:37Z F-0039 started: Dinis said yes in cl-8.services.conductor's session (11:36:26Z, event 1e976654, read at source: "Yes, start the 3 services. The 3 deliveries, right?"). Studio lead cl-8.services.visualisation gen 2; cap 80 USD agent usage; ElevenLabs and music quoted to Dinis before spend.
 - 11:34Z services scope and quote (proposed F-0039, 45 to 80 USD agent usage, stop at 80) recorded in the brief; end card and post descriptions drafted (docs/video/posts.md) after cl-8.maestro placed them in the cell.
 - 11:33Z narration quote from cl-8.elevenlabs: voice Clara V, about 2,700 credits for one take of V1 to V3 (about 5,400 with second takes); needs Dinis's yes in its own session.

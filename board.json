@@ -94,6 +94,11 @@
       "id": "B18",
       "column": "doing",
       "what": "Explainer videos (V1 website tour 16:9 + 9:16 cut, V2 classroom 9:16, V3 the agile cell 16:9 + 9:16 cut, optional V4 MRI): brief docs/video/brief.md; services factory and studio, ElevenLabs narration, outreach end message"
+    },
+    {
+      "id": "B19",
+      "what": "Next version of the MRI walkthrough from Dinis's own analysis of his knee (what was injured and what was not working); fine to post (Dinis, 12 Dec); waits on the file from Dinis",
+      "column": "todo"
     }
   ]
 }
