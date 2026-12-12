@@ -9,3 +9,4 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - 11:59Z drafts moved in here by the conductor.
 - 11:09Z Classroom, 3D explorer and MRI walkthrough added (09b622b), made by an agent on Dinis's ChatGPT account. Dinis consented to publishing the walkthrough of his own knee MRI.
 - 11:15Z The site became a proper website (home, How it was made, Next steps) with the workflows and next steps documented (docs/workflows.md, docs/next-steps.md), at Dinis's word.
+- 11:24Z Guided tour published: six articles with screenshots that walk a newcomer through Knee VR (Dinis, 12 Dec).

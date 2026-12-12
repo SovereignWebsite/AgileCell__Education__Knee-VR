@@ -109,3 +109,32 @@ code{font-size:.9em;background:var(--panel2);padding:.08rem .35rem;border-radius
 img{height:auto}
 .card img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 40%}
 .site-head .wrap{padding-top:1.2rem}
+/* articles */
+.article{max-width:50rem;margin:0 auto;padding:0 var(--gut)}
+.article-hero{padding:clamp(2.5rem,6vw,4rem) 0 1.5rem}
+.article-hero .meta{color:var(--muted);font-size:.92rem;margin-top:.6rem}
+.article h2{margin-top:2.6rem}
+.article p,.article li{color:#d5e0e2}
+.article ul,.article ol{padding-left:1.3rem}
+.article li{margin:.3rem 0}
+.figure{margin:1.6rem 0 2rem}
+.figure img{width:100%;border-radius:12px;border:1px solid var(--edge);box-shadow:0 20px 50px -25px rgba(0,0,0,.8)}
+.figure figcaption{color:var(--muted);font-size:.92rem;margin-top:.6rem}
+.figure.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.figure.pair figcaption{grid-column:1/-1}
+.figure.phones{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:30rem}
+.figure.phones figcaption{grid-column:1/-1}
+.try{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0}
+.kbd{display:inline-block;font-size:.85em;padding:.05rem .4rem;border:1px solid var(--edge);border-bottom-width:2px;border-radius:5px;background:var(--panel2);color:var(--ink)}
+.art-nav{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:3rem 0 1rem}
+.art-nav a{display:block;padding:1rem 1.1rem;border:1px solid var(--edge);border-radius:12px;background:var(--panel);text-decoration:none;color:var(--ink)}
+.art-nav a:hover,.art-nav a:focus-visible{border-color:var(--accent)}
+.art-nav span{display:block;font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.art-nav .next{text-align:right;grid-column:2}
+.series{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:art}
+.series li{counter-increment:art}
+.series .card .body h3::before{content:counter(art) ". ";color:var(--accent)}
+.callout{border-left:3px solid var(--warm);background:var(--panel);padding:.9rem 1.1rem;border-radius:0 10px 10px 0;color:var(--muted);margin:1.4rem 0}
+@media (max-width:60rem){.series{grid-template-columns:1fr 1fr}}
+@media (max-width:38rem){.series,.figure.pair,.art-nav{grid-template-columns:1fr}.art-nav .next{grid-column:1}}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

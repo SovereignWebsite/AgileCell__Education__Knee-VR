@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 11:24Z guided tour at Dinis's word: six articles with 20 screenshots (site/articles/), linked from the home page and the main menu; B17 done; B18 explainer video to plan.
 - 11:15Z the site made into a proper website at Dinis's word: new home page, How it was made (site/making/), Next steps (site/next/), share card, experiences linked home, root links fixed for the Pages address; docs/workflows.md and docs/next-steps.md. B12 to B16.
 - 11:09Z classroom, 3D explorer and MRI walkthrough in (09b622b, by an agent on Dinis's ChatGPT account, uploaded by Dinis); the walkthrough follows Dinis's own MRI, published with his consent and his words quoted, the doctor unnamed. B6 and B7 done; B11 medical-education review of the walkthrough.
 - 02:29Z start prompt for the anatomy-modeller on Dinis's ChatGPT account: docs/starts/anatomy-modeller-chatgpt.md (for Dinis to paste); its hand-overs come through Dinis to the conductor, who commits them.

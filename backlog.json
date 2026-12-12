@@ -79,6 +79,16 @@
       "id": "B16",
       "what": "The site as a proper website: home, How it was made, Next steps; workflows and next steps documented (Dinis, 12 Dec)",
       "status": "done"
+    },
+    {
+      "id": "B17",
+      "what": "Guided tour: six articles with screenshots (what it is, three feature tours, MRI to lesson, built by agents) (Dinis, 12 Dec)",
+      "status": "done"
+    },
+    {
+      "id": "B18",
+      "what": "An explainer video of Knee VR (Dinis, 12 Dec; he is expanding the brief); via the cl-8 media queue, quoted before any paid run",
+      "status": "todo"
     }
   ]
 }

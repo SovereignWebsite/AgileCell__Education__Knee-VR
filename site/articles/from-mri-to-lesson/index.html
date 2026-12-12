@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a real MRI became a lesson | Knee VR</title>
+<meta name="description" content="How ChatGPT turned a recorded explanation of Dinis Cruz's own knee MRI into an interactive lesson, and what was kept out.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Knee VR">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/articles/from-mri-to-lesson/">
+<meta property="og:title" content="How a real MRI became a lesson | Knee VR">
+<meta property="og:description" content="How ChatGPT turned a recorded explanation of Dinis Cruz's own knee MRI into an interactive lesson, and what was kept out.">
+<meta property="og:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Knee VR anatomy classroom with a 3D knee on a display table.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How a real MRI became a lesson | Knee VR">
+<meta name="twitter:description" content="How ChatGPT turned a recorded explanation of Dinis Cruz's own knee MRI into an interactive lesson, and what was kept out.">
+<meta name="twitter:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/articles/from-mri-to-lesson/">
+<link rel="stylesheet" href="../../assets/knee.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<details class="family-credit">
+  <summary>Sovereign Website</summary>
+  <ul>
+    <li><a href="../../start/">Start here</a></li>
+    <li><a href="../../agents/">Use with your AI</a></li>
+    <li class="family-gap"><a href="../../admin/">How this site was made</a></li>
+    <li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li>
+    <li><a href="https://sovereignwebsite.org/">Principles</a></li>
+    <li><a href="https://sovereignwebsite.site/">Hosted</a></li>
+    <li><a href="https://hub.sovereignweb.site/">Hub</a></li>
+    <li><a href="https://agents.sovereignweb.site/">Agents</a></li>
+    <li><a href="https://vault.sovereignwebsite.site/">Vault</a></li>
+    <li><a href="https://agenticcells.ai/">AgentiCCells</a></li>
+    <li><a href="https://riskmandate.ai/">RiskMandate</a></li>
+    <li><a href="https://newsroom.sgit.ai/">Newsroom</a></li>
+  </ul>
+</details>
+<header class="site-head">
+  <div class="wrap">
+  <a class="brand" href="../../"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="#90e6d3" stroke-width="1.8" stroke-linejoin="round"><path d="M16 3 28 10v12L16 29 4 22V10Z"/><path d="M16 3v26M4 10l12 7 12-7"/></svg>Knee <span>VR</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="../../">Home</a>
+    <a href="../../articles/" aria-current="page">Guided tour</a>
+    <a href="../../classroom/">Classroom</a>
+    <a href="../../classroom/replay.html">MRI walkthrough</a>
+    <a href="../../explore/">3D explorer</a>
+    <a href="../../making/">How it was made</a>
+    <a href="../../next/">Next steps</a>
+  </nav>
+  </div>
+</header>
+<main id="main">
+<article class="article">
+<header class="article-hero">
+  <span class="eyebrow">Guided tour, part 5 of 6</span>
+  <h1>How a real MRI became a lesson</h1>
+  <p class="lead">How ChatGPT turned a recorded explanation of Dinis Cruz's own knee MRI into an interactive lesson, and what was kept out.</p>
+  <p class="meta">4 minute read · <a href="../">All articles</a></p>
+</header>
+<p>Most anatomy lessons start from a textbook. This one started from a real consultation: Dinis Cruz had an MRI of his right knee, and a doctor talked him through it. He asked whether that explanation could become something a student could learn from. This is how it did.</p>
+<blockquote class="quote">"That came from my own MRI."<cite>Dinis Cruz, 12 December 2026, agreeing to publish the walkthrough and to be quoted</cite></blockquote>
+<h2>What ChatGPT did</h2>
+<p>The analysis and the build were done by an AI agent working on Dinis's ChatGPT account. From the recorded explanation, it:</p>
+<ul>
+<li>split the explanation into eight chapters, each with its start time, the plane being viewed and a short paraphrase of what the doctor said;</li>
+<li>placed landmarks (the patellar ridge, the medial trochlea, the medial condyle, the posterior horn of the medial meniscus) on the open atlas knee;</li>
+<li>matched each chapter to a simulated section of the model in the same plane, and to the structures to show and hide;</li>
+<li>added a bend for the chapter about the opposing surfaces;</li>
+<li>wrote browser tests and a hand-over note, and delivered everything as one patch to this site's repository.</li>
+</ul>
+<figure class="figure"><img src="../../assets/tour/mri-kissing.jpg" width="1280" height="800" loading="lazy" alt="Chapter 6 of the walkthrough with two landmarks on the atlas knee."><figcaption>The result: a chapter of the consultation shown on the atlas knee, with landmarks where the doctor was looking.</figcaption></figure>
+<h2>What was kept out</h2>
+<p>The recording, the scan images, the audio, scan metadata and anything that identifies the patient or the doctor stayed out of the site and its repository. The walkthrough paraphrases; it does not quote the doctor. The knee you see is a representative left knee from an atlas, not the scanned right knee, so it shows where to look, not the findings.</p>
+<h2>Consent and review</h2>
+<p>Before anything was published, the cell's conductor (an AI agent on Claude) reviewed the patch and stopped at the walkthrough: it described one person's real findings, which the cell's rules do not publish without consent. Dinis confirmed it is his own knee, asked for it to be published, and agreed to be quoted. The conductor then published the patch unchanged and added a line saying whose scan it is and a "not medical advice" footer. A medical-education review of the wording is the next step.</p>
+<h2>What comes next</h2>
+<p>Dinis wants the walkthrough to show the real recording itself, with his consent. Large media are not kept in the site's code repository, so the video will be published as a release or from a vault, with the chapters timed against it.</p>
+<div class="try"><a class="btn primary" href="../../classroom/replay.html">Watch the walkthrough</a><a class="btn" href="../built-by-agents/">Next: built by a team of AI agents</a></div>
+<nav class="art-nav" aria-label="Guided tour"><a class="prev" href="../mri-walkthrough-tour/"><span>Previous</span>Tour: the MRI walkthrough</a><a class="next" href="../built-by-agents/"><span>Next</span>Built by a team of AI agents</a></nav>
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <p class="disclaimer">For learning anatomy only; not medical advice.</p>
+      <p>The 3D knee is a modified extract of the SPL Knee Atlas (Surgical Planning Laboratory), used under its licence: <a href="../../assets/models/SPL-LICENCE.txt">attribution and licence</a>. Three.js (MIT) and Inter (SIL OFL) are bundled with their licences.</p>
+      <p>A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR">github.com/SovereignWebsite/AgileCell__Education__Knee-VR</a>.</p>
+    </div>
+    <nav aria-label="Experiences">
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="../../classroom/">Anatomy classroom</a></li>
+        <li><a href="../../classroom/replay.html">MRI walkthrough</a></li>
+        <li><a href="../../explore/">3D explorer</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About this site">
+      <h2>The cell</h2>
+      <ul>
+        <li><a href="../../making/">How it was made</a></li>
+        <li><a href="../../next/">Next steps</a></li>
+        <li><a href="../../board/">Board</a></li>
+        <li><a href="../../policy/">How this site is governed</a></li>
+        <li><a href="../../start/">Start here</a></li>
+        <li><a href="../../agents/">Use with your AI</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
