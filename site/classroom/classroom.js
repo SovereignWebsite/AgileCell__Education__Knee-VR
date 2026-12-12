@@ -4,7 +4,7 @@ import { openClassroom, attachNavigation } from './view.js'
 import { setupHeadset } from './headset.js'
 
 const byId = id => document.getElementById(id)
-const state = { flexion: 0, exploded: false, hiddenLayers: new Set(), selected: null }
+const state = { flexion: 0, exploded: false, hiddenLayers: new Set(), selected: null, findingsVisible: false }
 const canvas = byId('roomCanvas')
 const slider = byId('flexion')
 const layerChecks = Array.from(document.querySelectorAll('input[data-layer]'))
@@ -26,7 +26,15 @@ async function enterClassroom() {
   const help = dialog('helpDialog', 'closeHelp')
   const vrHelp = dialog('vrDialog', 'closeVR')
   byId('help').onclick = () => help.showModal()
-  const viewer = await openClassroom(canvas, byId('roomFallback'))
+  const findings = byId('classFindings')
+  findings.checked = false
+  let viewer
+  findings.onchange = () => {
+    state.findingsVisible = findings.checked
+    byId('classFindingsNote').hidden = !state.findingsVisible
+    viewer?.sync(state)
+  }
+  viewer = await openClassroom(canvas, byId('roomFallback'), undefined, byId('classFindingsMarkers'))
   const layerPanel = byId('layersPanel')
   const layerButton = byId('layersButton')
   const selector = byId('partSelect')

@@ -28,6 +28,12 @@ Open `classroom/replay.html` from the classroom or repository home page. Eight t
 
 Landmarks mark approximate anatomical regions on the existing left knee atlas. The original consultation showed a right knee. The walkthrough stores no source recording, images, audio, patient identifiers or scan metadata. The model illustrates where to look and how the surfaces relate. It contains no patient-specific geometry, damage, contact forces or MRI signal. Consult the formal MRI report for the clinical record.
 
+## Narrated patient lesson
+
+The classroom and MRI walkthrough link to `classroom/guide.html`. The presenter speaks one cue at a time, moves the atlas and places a pointer on the named structure. Play and pause, select a chapter, or seek with the slider. Inspecting the model pauses playback. Turning Voice off keeps captions and animation running. The lesson uses a local English browser voice when available, with bundled MP3 narration for browsers without a working voice.
+
+For clinical review, compare each chapter’s consultation note and source time with the original consultation or written report. Edit the explanations and glossary in `site/classroom/guide-script.js`. Update the corresponding speech files when changing spoken text. The generic left knee illustrates corresponding locations from the right-knee consultation. The joint geometry and flexion cannot measure lesion size, pain severity or forces. Publication of this teaching draft does not record clinical sign-off.
+
 ## Companion explorer
 
 The 3D explorer offers individual layer and part visibility, isolation, labels, flexion, an exploded view and a four-step tour with a self-check. Slice view cuts the resting mesh in three directions and fills the resulting contours in greyscale. Its flat-screen controls support mouse, touch and keyboard. It also supports WebXR for viewing and selecting parts. Open Classroom in its navigation to return to the teaching room.

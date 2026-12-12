@@ -1,0 +1,33 @@
+Knee anatomy lesson narration
+
+Each MP3 reads one cue from ../guide-script.js in chapter and cue order.
+The clips use a locally synthesised English teaching voice. The source
+consultation recording is separate from these generated files.
+
+Speech engine: Piper 1.9.1, GPL-3.0-or-later
+https://github.com/OHF-Voice/piper1-gpl
+
+Voice: en_US-ljspeech-medium, trained by Bryce Beattie
+https://huggingface.co/rhasspy/piper-voices/tree/5e5cbfd83ff2692b1220d72e3effc4a4a62c6dd7/en/en_US/ljspeech/medium
+Bryce Beattie lists the LJSpeech (medium) voice model as public domain.
+https://brycebeattie.com/files/tts/
+
+The model collection carries an MIT label. The voice card identifies the
+LJ Speech training dataset as public domain. Its recordings originated
+from LibriVox.
+https://keithito.com/LJ-Speech-Dataset/
+
+Rendering: mono at 22050 Hz, encoded with FFmpeg/libmp3lame at 56 kbit/s.
+The browser plays the resulting MP3 files directly.
+
+Rebuild after changing the spoken text
+
+Use Python with piper-tts 1.9.1, Node.js 22 or later and FFmpeg with
+libmp3lame. From the pinned voice directory above, download both
+en_US-ljspeech-medium.onnx and en_US-ljspeech-medium.onnx.json into
+the same local directory. From the site repository root, run
+
+  python tools/render-narration.py /path/to/en_US-ljspeech-medium.onnx
+
+The generator reads guide-script.js and checks that each rendered clip
+decodes, contains audible samples and meets the repository size limit.

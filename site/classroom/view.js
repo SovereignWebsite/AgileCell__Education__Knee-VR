@@ -3,6 +3,8 @@ import { makeRoom } from './room.js'
 import { loadModel, pose } from '../explore/model.js'
 import { softwareRenderer } from '../explore/software.js'
 import { parts } from '../explore/anatomy.js'
+import { createFindings } from './findings.js'
+import { createFindingMarkers } from './finding-markers.js'
 
 const radians = Math.PI / 180
 const limit = THREE.MathUtils.clamp
@@ -17,7 +19,7 @@ export function positionCamera(camera, angle) {
   camera.updateMatrixWorld()
 }
 
-export async function openClassroom(canvas, background, onDraw) {
+export async function openClassroom(canvas, background, onDraw, markerLayer) {
   const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(35, 1, .04, 40)
   const context = canvas.getContext('webgl2', { antialias: true, alpha: true })
@@ -35,6 +37,8 @@ export async function openClassroom(canvas, background, onDraw) {
   const knee = new THREE.Group()
   scene.add(knee)
   const meshes = await loadModel(knee)
+  const findings = createFindings(meshes)
+  const drawMarkers = markerLayer && createFindingMarkers(markerLayer, meshes, findings.anchors, project)
   const ray = new THREE.Raycaster()
   const pointer = new THREE.Vector2()
   const projected = new THREE.Vector3()
@@ -46,6 +50,9 @@ export async function openClassroom(canvas, background, onDraw) {
   let frame = 0
   let paused = false
   let backdrop = -1
+  let verticalOffset = 0
+  let width = 0
+  let height = 0
 
   function draw() {
     if (frame || paused) return
@@ -53,6 +60,7 @@ export async function openClassroom(canvas, background, onDraw) {
       frame = 0
       if (paused) return
       ;(renderer || software).render(scene, camera)
+      drawMarkers?.()
       onDraw?.()
     })
   }
@@ -60,7 +68,11 @@ export async function openClassroom(canvas, background, onDraw) {
     if (paused) return
     const w = canvas.clientWidth, h = canvas.clientHeight
     if (!w || !h) return
-    ;(renderer || software).setSize(w, h, false)
+    if (w !== width || h !== height) {
+      width = w
+      height = h
+      ;(renderer || software).setSize(w, h, false)
+    }
     camera.aspect = w / h
     const mobileFit = Math.min(1, camera.aspect / .60)
     camera.zoom = zoom * mobileFit
@@ -114,17 +126,42 @@ export async function openClassroom(canvas, background, onDraw) {
     const visible = Object.values(meshes).filter(mesh => mesh.visible)
     return ray.intersectObjects(visible, false)[0]?.object.name || null
   }
-  function project(id, vertex) {
+  function setPresentation(yawRadians, pitchRadians, magnification, offset) {
+    knee.position.y += offset - verticalOffset
+    verticalOffset = offset
+    const reframe = zoom !== magnification || orbit !== 0
+    yaw = yawRadians
+    pitch = pitchRadians
+    orbit = 0
+    zoom = magnification
+    if (reframe) layout()
+    orient()
+  }
+  function project(id, vertex, checkDepth = false) {
     const mesh = meshes[id]
     projected.fromBufferAttribute(mesh.geometry.attributes.position, vertex)
-    mesh.localToWorld(projected).project(camera)
-    return [(projected.x + 1) / 2, (1 - projected.y) / 2]
+    mesh.localToWorld(projected)
+    const distance = projected.distanceTo(camera.position)
+    projected.project(camera)
+    const position = [(projected.x + 1) / 2, (1 - projected.y) / 2]
+    if (checkDepth) {
+      pointer.set(projected.x, projected.y)
+      ray.setFromCamera(pointer, camera)
+      // Four atlas millimetres allow for neighbouring cartilage and small surface irregularities.
+      ray.far = Math.max(0, distance - 4 * knee.scale.x)
+      const covered = Object.values(meshes).some(m => m.visible && ray.intersectObject(m, false).length > 0)
+      ray.far = Infinity
+      position.push(covered)
+    }
+    return position
   }
   function sync(state) {
     const spread = Number(state.exploded)
     pose(meshes, state.flexion, spread)
+    findings.setVisible(!!state.findingsVisible, state.showCondyleFinding !== false)
+    if (markerLayer) markerLayer.hidden = !state.findingsVisible
     knee.scale.setScalar(restSize * (1 - .055 * spread))
-    knee.position.y = 1.66 + spread * .14
+    knee.position.y = 1.66 + spread * .14 + verticalOffset
     for (const [id, mesh] of Object.entries(meshes)) {
       mesh.visible = !state.hiddenLayers.has(parts[id][1]) && !state.hiddenParts?.has(id)
       const u = mesh.material.uniforms
@@ -147,7 +184,8 @@ export async function openClassroom(canvas, background, onDraw) {
   }
   new ResizeObserver(layout).observe(canvas)
   setView('room')
-  return { scene, renderer, knee, meshes, rotate, moveAround, changeZoom, setView, hit, project, sync, suspend, resume }
+  return { scene, renderer, knee, meshes, findingAnchors:findings.anchors,
+    rotate, moveAround, changeZoom, setView, setPresentation, hit, project, sync, suspend, resume }
 }
 
 // A drag starting on the specimen rotates it. A drag starting elsewhere

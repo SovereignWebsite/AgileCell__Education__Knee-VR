@@ -5,11 +5,18 @@ const vertexShader = `
   attribute vec4 color;
   varying vec3 N, P, V;
   varying float exposure;
+  #ifdef ATLAS_FINDING
+    attribute float findingWeight;
+    varying float finding;
+  #endif
   void main(){
     N = normalize(normalMatrix * normal);
     P = position;
     V = -(modelViewMatrix * vec4(position,1.)).xyz;
     exposure = color.r;
+    #ifdef ATLAS_FINDING
+      finding = findingWeight;
+    #endif
     gl_Position = projectionMatrix * vec4(-V,1.);
   }
 `
@@ -18,6 +25,11 @@ const vertexShader = `
 const fragmentShader = `
   varying vec3 N, P, V;
   varying float exposure;
+  #ifdef ATLAS_FINDING
+    varying float finding;
+    uniform float findingOpacity;
+    uniform vec3 findingTint;
+  #endif
   uniform vec3 tint;
   uniform float bone, strand, focus, shade, reveal;
   float hash(vec3 p){
@@ -57,7 +69,12 @@ const fragmentShader = `
     lit*=1.+(.15*fine+.11*grain+.10*mottling)*(.22+.78*bone+.52*strand);
     lit*=mix(vec3(.96,.90,.89),vec3(1.),ao)*ao;
     lit+=vec3(.12,.62,.60)*focus*(.4+rim);
-    gl_FragColor=vec4(lit*shade,1.);
+    lit*=shade;
+    #ifdef ATLAS_FINDING
+      vec3 red=findingTint*(.74+.26*lambert);
+      lit=mix(lit,red,finding*findingOpacity);
+    #endif
+    gl_FragColor=vec4(lit,1.);
   }
 `
 
@@ -70,6 +87,26 @@ export function surface(id) {
     strand: uniform(+['ligaments','tendons'].includes(layer)),
     focus: uniform(0), shade: uniform(1), reveal: uniform(0)
   }})
+}
+
+// Store the teaching overlay in rest-pose vertex coordinates. It then bends
+// with the tissue and participates in the surface's normal depth testing.
+export function markSurfaceRegion(mesh, vertex, radii, opacity) {
+  const positions = mesh.userData.original
+  const centre = vertex * 3
+  const weights = new Float32Array(positions.length / 3)
+  for (let j = 0; j < weights.length; j++) {
+    const i = j * 3
+    const distance = Math.hypot((positions[i] - positions[centre]) / radii[0],
+      (positions[i+1] - positions[centre+1]) / radii[1], (positions[i+2] - positions[centre+2]) / radii[2])
+    const edge = Math.max(0, Math.min(1, (1 - distance) / .68))
+    weights[j] = edge * edge * (3 - 2 * edge)
+  }
+  mesh.geometry.setAttribute('findingWeight', new T.BufferAttribute(weights, 1))
+  mesh.material.defines.ATLAS_FINDING = 1
+  mesh.material.uniforms.findingOpacity = opacity
+  mesh.material.uniforms.findingTint = {value:new T.Vector3(.98,.115,.165)}
+  mesh.material.needsUpdate = true
 }
 
 export async function loadModel(root) {

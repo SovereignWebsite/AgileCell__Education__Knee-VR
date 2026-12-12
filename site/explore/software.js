@@ -22,6 +22,7 @@ function raster(scene,camera,w,h,pixels) {
     const n=g.attributes.normal.array, ao=g.attributes.color
     const normal=new Matrix3().getNormalMatrix(new Matrix4().multiplyMatrices(camera.matrixWorldInverse,mesh.matrixWorld)).elements
     const u=material.uniforms
+    const region=pixels && !overlay && u.findingOpacity?.value ? g.attributes.findingWeight.array : null
     for(let j=0;j<count;j++){
       const i=j*3,x=p[i],y=p[i+1],z=p[i+2],m=matrix
       const d=1/(m[3]*x+m[7]*y+m[11]*z+m[15])
@@ -43,6 +44,13 @@ function raster(scene,camera,w,h,pixels) {
         light[i]=brightness*(tint.r*base+spec)
         light[i+1]=brightness*(tint.g*base+spec+.23*u.focus.value)
         light[i+2]=brightness*(tint.b*(base+.064)+spec+.23*u.focus.value)
+        if(region && region[j]){
+          const weight=region[j]*u.findingOpacity.value
+          const red=u.findingTint.value, illumination=255*(.74+.26*key)
+          light[i]+=(red.x*illumination-light[i])*weight
+          light[i+1]+=(red.y*illumination-light[i+1])*weight
+          light[i+2]+=(red.z*illumination-light[i+2])*weight
+        }
       }
     }
     for(let i=0;i<index.length;i+=3){

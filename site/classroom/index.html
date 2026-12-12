@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="classroom.css">
   <script type="module" src="classroom.js"></script>
 </head>
-<body>
+<body class="anatomy-classroom">
   <a class="skip" href="#roomCanvas">Skip to the classroom</a>
   <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="i-room" viewBox="0 0 24 24"><path d="M3 20V7l9-4 9 4v13l-9-4-9 4Zm9-17v13m-9 4h18"/></symbol>
@@ -66,10 +66,18 @@
   <main class="room" id="roomStage" aria-label="Virtual anatomy classroom">
     <div id="roomFallback" aria-hidden="true"></div>
     <canvas id="roomCanvas" tabindex="0" aria-label="Floating left knee. Drag the knee or use the arrow keys to rotate it. Use Shift and the left or right arrow to turn around the room. Plus and minus zoom. Home resets the view."></canvas>
+    <div id="classFindingsMarkers" aria-hidden="true" hidden></div>
     <div class="room-shade" aria-hidden="true"></div>
     <div class="title-block">
       <p class="specimen-meta"><svg class="icon" aria-hidden="true"><use href="#i-crosshair"/></svg>Left knee <span aria-hidden="true"></span> 17 structures</p>
       <h1>Anatomy classroom</h1>
+      <div class="classroom-study-controls">
+        <a class="narrated-link" href="guide.html"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Start narrated lesson</a>
+        <label class="classroom-findings-toggle" for="classFindings">
+          <input type="checkbox" id="classFindings" aria-controls="classFindingsNote classFindingsMarkers">
+          Show MRI findings
+        </label>
+      </div>
     </div>
     <div class="view-picker">
       <svg class="icon" aria-hidden="true"><use href="#i-orbit"/></svg>
@@ -134,6 +142,16 @@
       <p class="gesture-hint"><span><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg>Drag to rotate</span><i></i><span><svg class="icon" aria-hidden="true"><use href="#i-pointer"/></svg>Select a structure to inspect</span></p>
     </div>
   </main>
+  <aside id="classFindingsNote" class="classroom-findings-note" aria-labelledby="classFindingsTitle" tabindex="0" hidden>
+    <h2 id="classFindingsTitle">Three areas on the MRI</h2>
+    <p>Red marks show where the doctor saw changes on the right-knee MRI. Their locations on this left knee model are approximate.</p>
+    <ol>
+      <li><strong>Back of the kneecap</strong> The doctor saw marrow oedema (a fluid-like change inside the bone) and a small split in the cartilage covering it.</li>
+      <li><strong>Inner side of the groove</strong> The kneecap glides here. The doctor saw signs of stress on the side of the groove nearest the other knee.</li>
+      <li><strong>Inner end of the thighbone</strong> The doctor also saw marrow oedema in this rounded part of the bone, just above the joint.</li>
+    </ol>
+    <p class="classroom-marker-key">Dashed rings mark spots behind other tissue. Rotate the knee or choose <strong>Exploded</strong> to look between the surfaces.</p>
+  </aside>
   <footer class="edu-footer">
     <span>For learning anatomy only; not medical advice.</span>
     <a href="../assets/models/SPL-LICENCE.txt">Model credits</a>

@@ -99,6 +99,98 @@ function expectSceneChange(before, after, description) {
   assert(changed > before.length / 4 * 0.025, description)
 }
 
+// Isolate the canvas so red pins, labels and the explanation cannot satisfy a
+// test intended for shading on the tissue itself.
+async function redSurfacePixels(page) {
+  await waitForPaint(page)
+  const png = await page.locator('#roomCanvas').screenshot({
+    style: '#roomCanvas ~ * { visibility: hidden !important; }'
+  })
+  return page.evaluate(async data => {
+    const image = new Image()
+    image.src = 'data:image/png;base64,' + data
+    await image.decode()
+    const canvas = document.createElement('canvas')
+    canvas.width = image.width
+    canvas.height = image.height
+    const ctx = canvas.getContext('2d')
+    ctx.drawImage(image, 0, 0)
+    const rgba = ctx.getImageData(0, 0, canvas.width, canvas.height).data
+    let count = 0
+    for (let i = 0; i < rgba.length; i += 4) {
+      if (rgba[i] > 135 && rgba[i] > rgba[i + 1] + 80 && rgba[i] > rgba[i + 2] + 80) count++
+    }
+    return count
+  }, png.toString('base64'))
+}
+
+async function testFindings(page) {
+  const toggle = page.getByRole('checkbox', {name: /MRI findings/i})
+  const note = page.locator('#classFindingsNote')
+  const markers = page.locator('#classFindingsMarkers')
+  assert.equal(await toggle.isChecked(), false)
+  assert(await note.isHidden())
+  await toggle.check()
+  assert(await note.isVisible())
+  const explanation = await note.innerText()
+  for (const area of [/kneecap/i, /groove/i, /thighbone/i]) assert.match(explanation, area)
+  await waitForPaint(page)
+  assert.equal(await markers.locator('g[data-finding]:visible').count(), 3)
+  const anchor = id => markers.locator('[data-finding="' + id + '"] [data-anchor]')
+    .evaluate(el => [el.cx.baseVal.value, el.cy.baseVal.value])
+  const cap = await anchor('patella')
+  await page.locator('#flexion').fill('45')
+  await waitForPaint(page)
+  assert.notDeepEqual(await anchor('patella'), cap, 'The kneecap marker should follow flexion')
+  const condyle = await anchor('condyle')
+  await page.locator('#roomCanvas').press('ArrowRight')
+  await waitForPaint(page)
+  assert.notDeepEqual(await anchor('condyle'), condyle, 'The thighbone marker should follow rotation')
+  const play = page.locator('#play')
+  await play.click()
+  await toggle.uncheck()
+  await toggle.check()
+  assert.equal(await play.getAttribute('aria-pressed'), 'true', 'Toggling findings should preserve playback')
+  await page.waitForFunction(() => document.querySelector('#flexion').valueAsNumber !== 45)
+  await play.click()
+  await page.locator('#flexion').fill('45')
+
+  // Separate opposing surfaces and look across the joint to expose red tissue.
+  await page.selectOption('#roomView', 'front')
+  await page.locator('#exploded').click()
+  // Keep the projection identical during the colour comparison. Opening the
+  // explanation naturally reflows the classroom on smaller screens.
+  const box = await page.locator('#roomCanvas').boundingBox()
+  const fixedSize = await page.addStyleTag({content:
+    '#roomCanvas, #roomFallback { width:' + box.width + 'px !important; height:' + box.height + 'px !important; }'
+  })
+  const shaded = await redSurfacePixels(page)
+  await toggle.uncheck()
+  assert(await note.isHidden())
+  assert.equal(await markers.locator('g[data-finding]:visible').count(), 0)
+  assert.equal(await page.inputValue('#flexion'), '45')
+  assert.equal(await page.inputValue('#roomView'), 'front')
+  assert.equal(await page.locator('#exploded').getAttribute('aria-pressed'), 'true')
+  const unshaded = await redSurfacePixels(page)
+  assert(shaded > unshaded + 12, 'The overlay should add red pixels to the actual knee')
+  await toggle.check()
+  assert.equal(await redSurfacePixels(page), shaded, 'Toggling should restore the same shaded pose')
+
+  await page.locator('#layersButton').click()
+  await page.locator('[data-layer="cartilage"]').uncheck()
+  await waitForPaint(page)
+  assert(await markers.locator('[data-finding="groove"]').isHidden())
+  assert(await markers.locator('[data-finding="patella"]').isVisible())
+  await page.locator('[data-layer="bones"]').uncheck()
+  await page.locator('#closeLayers').click()
+  await waitForPaint(page)
+  assert.equal(await markers.locator('g[data-finding]:visible').count(), 0)
+  const healthy = await redSurfacePixels(page)
+  await toggle.uncheck()
+  assert.equal(await redSurfacePixels(page), healthy, 'The remaining soft tissues should stay unmarked')
+  await fixedSize.evaluate(style => style.remove())
+}
+
 async function testDesktop(page) {
   const click = selector => page.locator(selector).click()
   await click('#help')
@@ -221,6 +313,7 @@ async function main() {
       const {page, errors} = await openClassroom(browser, touch)
       if (touch) await testTouch(page)
       else await testDesktop(page)
+      await testFindings(page)
       assert.deepEqual(errors, [], 'The classroom should run without JS or resource errors')
       await page.context().close()
     }

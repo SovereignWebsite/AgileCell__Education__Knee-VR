@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Your knee MRI, explained | Knee VR</title>
+  <meta name="description" content="Follow a narrated guide to the knee MRI consultation. See each structure on a moving 3D knee and look up the medical terms in plain English.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Knee VR">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/guide.html">
+  <meta property="og:title" content="Your knee MRI, explained | Knee VR">
+  <meta property="og:description" content="Follow a narrated guide to the knee MRI consultation. See each structure on a moving 3D knee and look up the medical terms in plain English.">
+  <meta property="og:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Knee VR anatomy education">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Your knee MRI, explained | Knee VR">
+  <meta name="twitter:description" content="Follow a narrated guide to the knee MRI consultation. See each structure on a moving 3D knee and look up the medical terms in plain English.">
+  <meta name="twitter:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
+  <link rel="canonical" href="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/guide.html">
+  <link rel="stylesheet" href="classroom.css">
+  <link rel="stylesheet" href="guide.css">
+  <link rel="stylesheet" href="guide-motion.css">
+  <script type="module" src="guide.js"></script>
+</head>
+<body class="guide">
+  <a class="skip" href="#guideMain">Skip to the lesson</a>
+  <header class="app-bar guide-bar">
+    <a class="brand" href="./">
+      <svg class="brand-symbol" viewBox="0 0 40 42" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 2 37 11.5 20 21 3 11.5Z" fill="currentColor" fill-opacity=".16"/>
+        <path d="M3 11.5v18.7L20 40l17-9.3V11.5M20 40V21M11.5 16.25V26L20 31l8.5-5v-9.75M3 30.2l8.5-4.2m17 0 8.5 4.2M20 2v9.5L11.5 16.25m8.5-4.75 8.5 4.75"/>
+      </svg>
+      <span>Knee <b>VR</b></span>
+    </a>
+    <nav class="module-nav" aria-label="Learning spaces">
+      <a href="./">Classroom</a>
+      <a href="replay.html">MRI walkthrough</a>
+    </nav>
+  </header>
+  <main id="guideMain">
+    <div class="guide-head">
+      <div>
+        <h1>Your knee MRI, explained</h1>
+        <p>Follow the doctor’s explanation, one structure at a time.</p>
+      </div>
+      <div class="review-state">Awaiting clinician review</div>
+    </div>
+    <div class="guide-spread">
+      <section class="guide-explanation" aria-labelledby="guideChapter">
+        <div class="chapter-picker">
+          <label for="guideChapters">Chapter</label>
+          <div class="chapter-choice">
+            <select id="guideChapters"></select>
+            <svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="guide-text">
+          <p id="guideStatus" class="guide-status" data-kind="orientation">Anatomy</p>
+          <h2 id="guideChapter">Finding the kneecap</h2>
+          <p id="guideCaption"></p>
+          <details class="consultation-note">
+            <summary>Consultation note</summary>
+            <p id="guideClinical"></p>
+            <p id="guideSourceTime"></p>
+          </details>
+        </div>
+      </section>
+      <section class="guide-visual" aria-labelledby="modelHeading">
+        <div class="guide-visual-bar">
+          <h2 id="modelHeading"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5Zm9 5v10l-9 5-9-5V7m9 5v10"/></svg> Left knee atlas</h2>
+          <button type="button" id="guideReset"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 .2 5M4 5v5h5"/></svg> Guided view</button>
+        </div>
+        <div id="guideStage">
+          <div id="guideBackdrop" aria-hidden="true"></div>
+          <canvas id="guideCanvas" tabindex="0" aria-label="Interactive model of the left knee. Drag the specimen or use the arrow keys to rotate. Scroll, pinch, or use plus and minus to zoom."></canvas>
+          <div id="guidePointer" aria-hidden="true"></div>
+          <p id="guideLoading" role="status">Opening the knee atlas…</p>
+        </div>
+        <div class="guide-atlas-key">
+          <label class="guide-findings" for="guideFindings">
+            <input type="checkbox" id="guideFindings" aria-describedby="guideAtlasNote" checked>
+            Show findings in red
+          </label>
+          <p id="guideAtlasNote" class="guide-atlas-note">Red shading marks the approximate locations discussed in the right-knee consultation.</p>
+        </div>
+      </section>
+      <section class="guide-transport" aria-label="Lesson playback">
+        <div class="seek-strip">
+          <label for="guideSeek" class="visually-hidden">Lesson position</label>
+          <input type="range" id="guideSeek" min="0" max="100" value="0">
+          <span id="guideTime">0:00</span>
+        </div>
+        <div class="guide-actions">
+          <button type="button" class="primary-play" id="guidePlay">Play lesson</button>
+          <button type="button" class="step-button" id="guidePrevious" aria-label="Previous chapter" title="Previous chapter"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg></button>
+          <button type="button" class="step-button" id="guideNext" aria-label="Next chapter" title="Next chapter"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></svg></button>
+          <label class="voice-toggle" for="guideVoice">
+            <input type="checkbox" id="guideVoice" checked>
+            <span>Voice</span>
+          </label>
+        </div>
+        <audio id="guideAudio" preload="none"></audio>
+        <p id="guideVoiceStatus" role="status">Narrated with your browser’s voice.</p>
+      </section>
+    </div>
+    <section class="guide-glossary" aria-labelledby="glossaryHeading">
+      <header class="glossary-top">
+        <h2 id="glossaryHeading"><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.5c3.8-.7 7 .2 9 2.2 2-2 5.2-2.9 9-2.2v14c-3.8-.7-7 .2-9 2.2-2-2-5.2-2.9-9-2.2zM12 6.7v14"/></svg> Medical terms, in plain English</h2>
+      </header>
+      <div class="glossary-current">
+        <h3>In this chapter</h3>
+        <dl id="guideTerms"></dl>
+      </div>
+      <details class="glossary-all">
+        <summary>Full glossary <svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <dl id="guideGlossary"></dl>
+      </details>
+    </section>
+    <footer class="guide-footer">
+      <p>For learning anatomy only. The clinician’s written report is the clinical record.</p>
+      <div id="guideSources"></div>
+      <p><a href="../assets/models/SPL-LICENCE.txt">Atlas credits</a> · <a href="narration/CREDITS.txt">Narration credits</a> · <a href="https://www.radiologyinfo.org/en/info/kneemr">Knee MRI reference</a></p>
+    </footer>
+  </main>
+</body>
+</html>
