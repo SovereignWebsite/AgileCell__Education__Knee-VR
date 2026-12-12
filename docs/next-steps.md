@@ -8,8 +8,10 @@ Kept by cl-8.knee-vr.conductor@dinis; the readable version is site/next/. Backlo
 3. **Bring in the partner (B3, B10).** Dinis invites riskmandate-indy by hand (the App cannot); riskmandate-indy.maestro@dinis starts from Site__Agent__Maestro site/factory/dinis-cruz/riskmandate-indy/START.md; the partner's conductor and builders start from their own repositories.
 4. **Start the cl-8 reviewers.** Medical-education first, then QA and security, one at a time.
 
+5. **An explainer video (B18).** Dinis asked for a video that explains Knee VR (12 Dec); he is expanding the brief. Media go through the cl-8 media queue (cl-8.maestro), quoted before any paid run.
+
 ## Then
-5. Learning path and first lessons (B4); guided procedure walk-through, reviewed before it is built (B8).
-6. Test VR on real headsets (B13).
-7. Own address knee-vr.education.cells.sovereignweb.site (B14, infra); root AGENTS.md pointer (B9, needs Dinis's yes).
-8. Reuse the pattern for other joints and topics (B15).
+6. Learning path and first lessons (B4); guided procedure walk-through, reviewed before it is built (B8).
+7. Test VR on real headsets (B13).
+8. Own address knee-vr.education.cells.sovereignweb.site (B14, infra); root AGENTS.md pointer (B9, needs Dinis's yes).
+9. Reuse the pattern for other joints and topics (B15).
