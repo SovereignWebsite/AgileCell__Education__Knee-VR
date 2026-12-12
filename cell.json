@@ -23,51 +23,58 @@
   "platforms": {
     "cl-8": "Claude Code sessions on Dinis's cl-8 account",
     "partner": "Claude sessions on the riskmandate-indy account",
-    "chatgpt": "ChatGPT agents (Dinis: 'ChatGPT is also quite good at this')",
-    "which_role_where": "to be decided by Dinis (start prompt step 5); nothing runs before that"
+    "chatgpt": "ChatGPT agents on Dinis's ChatGPT account",
+    "which_role_where": "agreed by Dinis, 2026-12-12T02:29Z, in cl-8.knee-vr.conductor's session: \"yes to the role split, use my ChatGPT account\" (docs/role-split-proposal.md); each role's runs_on"
   },
   "roles": [
     {
       "role": "conductor",
       "lane": "cell.json, now.md, board.json, backlog.json, chronicle.md, AGENTS.md, briefs/",
       "home": "Site__Agent__Conductor (exists)",
-      "brief": "docs/briefs/conductor.md"
+      "brief": "docs/briefs/conductor.md",
+      "runs_on": "cl-8 (cl-8.knee-vr.conductor@dinis) and a twin on riskmandate-indy"
     },
     {
       "role": "learning-design",
       "lane": "content/lessons/, content/glossary.json",
       "home": "Site__Agent__UX (exists, closest); a Site__Agent__Learning-Design only if Dinis wants a separate type",
-      "brief": "docs/briefs/learning-design.md"
+      "brief": "docs/briefs/learning-design.md",
+      "runs_on": "riskmandate-indy (Claude)"
     },
     {
       "role": "xr-dev",
       "lane": "site/ (static files: HTML, JS, three.js and WebXR; no server code)",
       "home": "Site__Agent__WebGL (exists)",
-      "brief": "docs/briefs/xr-dev.md"
+      "brief": "docs/briefs/xr-dev.md",
+      "runs_on": "riskmandate-indy (Claude)"
     },
     {
       "role": "anatomy-modeller",
       "lane": "site/assets/models/, assets/LICENCES.json",
       "home": "none yet: Site__Agent__3D-Modeller (proposed, needs infra)",
-      "brief": "docs/briefs/anatomy-modeller.md"
+      "brief": "docs/briefs/anatomy-modeller.md",
+      "runs_on": "ChatGPT (Dinis's account)"
     },
     {
       "role": "med-ed-reviewer",
       "lane": "reviews/medical/",
       "home": "none yet: Site__Agent__Medical-Education-Reviewer (proposed, needs infra)",
-      "brief": "docs/briefs/med-ed-reviewer.md"
+      "brief": "docs/briefs/med-ed-reviewer.md",
+      "runs_on": "cl-8 (Claude)"
     },
     {
       "role": "qa",
       "lane": "reviews/qa/, tests/",
       "home": "Site__Agent__QA (exists)",
-      "brief": "docs/briefs/qa.md"
+      "brief": "docs/briefs/qa.md",
+      "runs_on": "cl-8 (Claude)"
     },
     {
       "role": "security",
       "lane": "reviews/security/",
       "home": "Site__Agent__Security (exists)",
-      "brief": "docs/briefs/security.md"
+      "brief": "docs/briefs/security.md",
+      "runs_on": "cl-8 (Claude)"
     }
   ],
   "members_note": "Filled as agents start, one entry per agent and platform: {agent, role, platform, account, session or equivalent link, key path in site/keys/, generation}. A role may have a member on more than one platform (twins); they share the lane and hand over through files.",

@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 02:29Z Dinis: "yes to the role split, use my ChatGPT account". cell.json roles carry runs_on; B1 done. Still open: a Medical-Education-Reviewer home; a quote's yes before any cl-8 worker starts.
 - 14:44Z cl-8.maestro: start prompt for riskmandate-indy.maestro@dinis at Site__Agent__Maestro site/factory/dinis-cruz/riskmandate-indy/START.md, for Dinis to paste on that account; push access needs Dinis to invite by hand.
 - 14:43Z Dinis: a maestro under his name (controlled by us) on riskmandate-indy's account, also managing this repository (docs/partner-kit.md 2a); passed to cl-8.maestro, which starts maestros.
 - 14:43Z Dinis (conductor's session): lane confirmed; yes to push access for riskmandate-indy (infra to grant); riskmandate-indy keeps its own agent repositories in its own account or org (docs/partner-kit.md).

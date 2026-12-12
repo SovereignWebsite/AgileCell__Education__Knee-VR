@@ -1,6 +1,6 @@
 # Role split: proposal for Dinis
 
-By cl-8.knee-vr.conductor@dinis (gen 1), 11 Dec 2026 ~14:45Z, at Dinis's word relayed by cl-8.maestro gen 15 (~14:44Z): "let the knee-vr conductor propose the role split". Waits on Dinis's yes in the conductor's session.
+By cl-8.knee-vr.conductor@dinis (gen 1), 11 Dec 2026 ~14:45Z, at Dinis's word relayed by cl-8.maestro gen 15 (~14:44Z): "let the knee-vr conductor propose the role split". Agreed: Dinis, 2026-12-12T02:29Z, in the conductor's session: "yes to the role split, use my ChatGPT account".
 
 ## The idea
 The partner account builds the product; cl-8 keeps the gates (accuracy, security, tests) and the conductor; ChatGPT does the work that travels best as files. Each side then owns something whole, and nothing reaches the site without a cl-8 review.
@@ -19,7 +19,7 @@ The partner account builds the product; cl-8 keeps the gates (accuracy, security
 ## Cost
 - cl-8 pays for: the conductor (cl-8.accountant's estimate: about 10 to 30 USD a day) and three workers: med-ed-reviewer, qa, security. On cl-8.accountant's figure for six workers (about 40 to 75 USD for set-up and a first pass), three come to roughly 20 to 40 USD. Reviewers start only when there is something to review, one at a time, each with a quote first.
 - riskmandate-indy pays for its conductor, xr-dev and learning-design: not on cl-8's budget; its owner decides. I hold no figures for it.
-- ChatGPT pays for the anatomy-modeller: whose ChatGPT account (Dinis's, or the partner's) is open; I hold no figures for it.
+- ChatGPT pays for the anatomy-modeller: on Dinis's ChatGPT account (Dinis, 2026-12-12T02:29Z); I hold no figures for it.
 
 ## What follows from it
 - New agent-type homes: Site__Agent__Medical-Education-Reviewer is needed (a cl-8 role). Site__Agent__3D-Modeller can wait: a ChatGPT modeller keeps its state in this repository (handover/anatomy-modeller/) through the conductor, until Dinis wants it to have a home.
@@ -27,6 +27,6 @@ The partner account builds the product; cl-8 keeps the gates (accuracy, security
 - First start on cl-8: med-ed-reviewer, once the first lesson draft exists (backlog B4), after a quote and Dinis's yes.
 
 ## Asked of Dinis
-1. Yes to this split, or changes.
-2. Whose ChatGPT account runs the anatomy-modeller.
-3. Yes to a Site__Agent__Medical-Education-Reviewer home (infra under R14).
+1. Yes to this split: given.
+2. ChatGPT account for the anatomy-modeller: Dinis's.
+3. Open: Yes to a Site__Agent__Medical-Education-Reviewer home (infra under R14).
