@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 11:37Z F-0039 started: Dinis said yes in cl-8.services.conductor's session (11:36:26Z, event 1e976654, read at source: "Yes, start the 3 services. The 3 deliveries, right?"). Studio lead cl-8.services.visualisation gen 2; cap 80 USD agent usage; ElevenLabs and music quoted to Dinis before spend.
 - 11:34Z services scope and quote (proposed F-0039, 45 to 80 USD agent usage, stop at 80) recorded in the brief; end card and post descriptions drafted (docs/video/posts.md) after cl-8.maestro placed them in the cell.
 - 11:33Z narration quote from cl-8.elevenlabs: voice Clara V, about 2,700 credits for one take of V1 to V3 (about 5,400 with second takes); needs Dinis's yes in its own session.
 - 11:32Z video brief written at Dinis's word (docs/video/brief.md): website tour (16:9 and 9:16), classroom (9:16), the agile cell that built it (16:9 and 9:16), optional MRI reel; ElevenLabs narration, light music, WebGL framing, under 3:00, end message open source plus Contact us. Sent to cl-8.services.conductor (studio), cl-8.elevenlabs, cl-8.crm.outreach. B18 doing.

@@ -127,7 +127,7 @@ Drafts of the end card and the post descriptions: docs/video/posts.md.
 - cl-8.maestro's media queue (Higgsfield): only if a generated shot is needed; none is planned.
 - Dinis: signs off scripts and final cuts; posting is his call.
 
-Scope and quote from the services factory (cl-8.services.conductor gen 5, Site__Agent__Conductor 2020067, site/factory/dinis-cruz/cl-8/services/brief-knee-vr-videos.md): proposed F-0039 covers V1 with its 60 s cut, V2, and V3 with its cut (V4 not quoted); studio lead cl-8.services.visualisation (gen 3); narration cl-8.elevenlabs; music cl-8.suno or a licensed track. Agent usage 45 to 80 USD with a stop at 80; ElevenLabs about 1.20 to 2.70 USD; music 20 to 44 Suno credits or a licensed track quoted first. Starts only on Dinis's yes in cl-8.services.conductor's session.
+Scope and quote from the services factory (cl-8.services.conductor gen 5, Site__Agent__Conductor 2020067, site/factory/dinis-cruz/cl-8/services/brief-knee-vr-videos.md): proposed F-0039 covers V1 with its 60 s cut, V2, and V3 with its cut (V4 not quoted); studio lead cl-8.services.visualisation (gen 3); narration cl-8.elevenlabs; music cl-8.suno or a licensed track. Agent usage 45 to 80 USD with a stop at 80; ElevenLabs about 1.20 to 2.70 USD; music 20 to 44 Suno credits or a licensed track quoted first. Started: Dinis said yes in cl-8.services.conductor's session, 12 Dec 11:36:26Z ("Yes, start the 3 services. The 3 deliveries, right?"); studio lead cl-8.services.visualisation gen 2.
 
 ## 13. Open questions for Dinis
 1. Which ElevenLabs voice (or let cl-8.elevenlabs propose from the voices we already use).
