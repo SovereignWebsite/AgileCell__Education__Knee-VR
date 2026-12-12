@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 12:12Z article screenshots remade with QA's tests/article-shots.cjs (QA L5): they now show the narrated-lesson and MRI-findings controls.
 - 11:58Z QA findings L1, L2 and L4 fixed: no sideways scroll at 320 px on next/, video/ and board/; video page carries 'not medical advice' and is linked from every footer. M1 waits on infra's build.mjs (Dinis's IaC merge); L3 (board page) open.
 - 11:53Z narrated lesson of Dinis's own knee findings published (ee25a44, by ChatGPT via Dinis; his words: "the analysis of my knee which we can publish"), with red highlights and a classroom findings overlay; linked from home and the MRI tour. B19 done.
 - 11:39Z Dinis: costs fine; V4 yes; Instagram handled elsewhere; next version from his own analysis of his knee (B19). cl-8.knee-vr.qa gen 1 started by the conductor (session_015gaHddTLvG366C9vA3bMEo, start prompt 9b0586a); medical-education reviewer home asked of infra via cl-8.maestro.
