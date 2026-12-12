@@ -4,74 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Knee VR</title>
-<meta name="description" content="The cell building a website that uses virtual reality to help teach knee anatomy and care to students, with a partner: its board, backlog, decisions and pages.">
+<meta name="description" content="Learn the knee in 3D and VR: an anatomy classroom, a 3D explorer and a walkthrough of a real knee MRI, in the browser. For learning anatomy only; not medical advice.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Knee VR">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/">
 <meta property="og:title" content="Knee VR">
-<meta property="og:description" content="The cell building a website that uses virtual reality to help teach knee anatomy and care to students, with a partner: its board, backlog, decisions and pages.">
+<meta property="og:description" content="Learn the knee in 3D and VR: an anatomy classroom, a 3D explorer and a walkthrough of a real knee MRI, in the browser. For learning anatomy only; not medical advice.">
 <meta property="og:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Knee VR">
+<meta property="og:image:alt" content="The Knee VR anatomy classroom with a 3D knee on a display table.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Knee VR">
-<meta name="twitter:description" content="The cell building a website that uses virtual reality to help teach knee anatomy and care to students, with a partner: its board, backlog, decisions and pages.">
+<meta name="twitter:description" content="Learn the knee in 3D and VR: an anatomy classroom, a 3D explorer and a walkthrough of a real knee MRI, in the browser. For learning anatomy only; not medical advice.">
 <meta name="twitter:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
 <link rel="canonical" href="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/">
-<style>
-:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5d5c57;--accent:#2f6b4f;--line:#e4e1d8}
-@media (prefers-color-scheme:dark){:root{--bg:#141513;--fg:#ecebe6;--muted:#a8a69e;--accent:#7fc3a0;--line:#2c2d29}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-main{max-width:44rem;margin:0 auto;padding:10vh 1rem 4rem}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem}
-.mark{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
-h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin:.4rem 0 1rem}
-p{color:var(--muted);margin:0 0 1rem}a{color:var(--accent)}
-footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
-/* The Sovereign Website credit on a customer's site: one small, muted control at the far top right that opens a
-   pop-up menu of the family links. Not a strip and not a menu bar: the site is about its owner (Dinis, 20 November
-   2026: "It needs to fundamentally be about the site and who is it about ... top right pop-up menu").
-   CSS only (details/summary), so no script and no CSP issue. It sits in the page's corner, above the owner's header;
-   a site whose own header uses that corner moves it with --family-top / --family-right.
-   To remove it, the owner sets one attribute: <html data-family-credit="off">. */
-.family-credit{--fam-fg:var(--family-fg,#5a5a5a);--fam-strong:var(--family-fg-strong,#111);--fam-bg:var(--family-bg,#fff);
-  position:absolute;top:var(--family-top,.4rem);right:var(--family-right,.75rem);z-index:50;font-size:.75rem;line-height:1.4}
-@media (prefers-color-scheme:dark){.family-credit{--fam-fg:var(--family-fg,#b5b5b5);--fam-strong:var(--family-fg-strong,#fff);--fam-bg:var(--family-bg,#1c1c1c)}}
-.family-credit summary{display:inline-flex;align-items:center;gap:.3rem;cursor:pointer;color:var(--fam-fg);list-style:none;min-height:24px;padding:.15rem .3rem;border-radius:4px}
-.family-credit summary::-webkit-details-marker{display:none}
-.family-credit summary::after{content:"";width:.35rem;height:.35rem;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg) translateY(-2px)}
-.family-credit summary:hover,.family-credit summary:focus-visible,.family-credit[open] summary{color:var(--fam-strong)}
-.family-credit ul{position:absolute;right:0;top:100%;margin:.25rem 0 0;padding:.35rem 0;list-style:none;min-width:11rem;
-  background:var(--fam-bg);border:1px solid rgba(127,127,127,.3);border-radius:6px;box-shadow:0 4px 16px rgba(0,0,0,.12)}
-.family-credit a{display:block;padding:.3rem .8rem;min-height:24px;color:var(--fam-fg);text-decoration:none}
-.family-credit a:hover,.family-credit a:focus-visible{color:var(--fam-strong);background:rgba(127,127,127,.1)}
-.family-credit .family-gap{border-bottom:1px solid rgba(127,127,127,.25);padding-bottom:.3rem;margin-bottom:.3rem}
-[data-family-credit="off"] .family-credit{display:none}
-@media print{.family-credit{display:none}}
-.top{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem;max-width:44rem;margin:0 auto;padding:2.2rem 1rem 0}
-.top .name{font-weight:600;color:var(--fg);text-decoration:none}
-.own{display:flex;gap:1rem;margin-left:auto;font-size:.95rem}
-.viewer-links{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem}.viewer-links .classroom-link{display:inline-block;padding:.5rem .9rem;border-radius:7px;background:var(--accent);color:var(--bg);font-weight:650;text-decoration:none}.viewer-links .classroom-link:hover{text-decoration:underline}
-.own a,.site-links a{color:var(--accent);font-weight:600}
-.site-links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-bottom:.8rem;font-size:.95rem}
-@media (max-width:40rem){.own{margin:0;width:100%}}
-h2{font-size:1.25rem;margin:2rem 0 .5rem}ol,ul.plain{color:var(--muted);padding-left:1.2rem}li{margin:.35rem 0}
-pre{background:rgba(127,127,127,.1);padding:.8rem 1rem;border-radius:6px;white-space:pre-wrap;font-size:.9rem;color:var(--fg)}
-code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
-@media (max-width:599px){footer,.family-credit,.family,.site-links{font-size:15px}}
-</style>
+<link rel="stylesheet" href="assets/knee.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <details class="family-credit">
   <summary>Sovereign Website</summary>
   <ul>
-    <li><a href="/start/">Start here</a></li>
-    <li><a href="/agents/">Use with your AI</a></li>
-    <li class="family-gap"><a href="/admin/">How this site was made</a></li>
+    <li><a href="start/">Start here</a></li>
+    <li><a href="agents/">Use with your AI</a></li>
+    <li class="family-gap"><a href="admin/">How this site was made</a></li>
     <li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li>
     <li><a href="https://sovereignwebsite.org/">Principles</a></li>
     <li><a href="https://sovereignwebsite.site/">Hosted</a></li>
@@ -83,31 +42,158 @@ code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
     <li><a href="https://newsroom.sgit.ai/">Newsroom</a></li>
   </ul>
 </details>
-<header class="top">
-  <a class="name" href="/">Knee VR</a>
-  <nav class="own" aria-label="This site">
-    <a href="/video/">The video</a>
-    <a href="/board/">Board</a>
-    <a href="/start/">Start here</a>
-    <a href="/agents/">Use with your AI</a>
+<header class="site-head">
+  <div class="wrap">
+  <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="#90e6d3" stroke-width="1.8" stroke-linejoin="round"><path d="M16 3 28 10v12L16 29 4 22V10Z"/><path d="M16 3v26M4 10l12 7 12-7"/></svg>Knee <span>VR</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="./" aria-current="page">Home</a>
+    <a href="classroom/">Classroom</a>
+    <a href="classroom/replay.html">MRI walkthrough</a>
+    <a href="explore/">3D explorer</a>
+    <a href="making/">How it was made</a>
+    <a href="next/">Next steps</a>
   </nav>
+  </div>
 </header>
 <main id="main">
-<div class="mark">sovereignwebsite.github.io/AgileCell__Education__Knee-VR</div>
-<h1>Knee VR</h1>
-<p>The cell building a website that uses virtual reality to help teach knee anatomy and care to students, with a partner: its board, backlog, decisions and pages.</p>
-<p>Visit the virtual classroom to rotate a floating left knee, explore its layers and see how the joint bends. You can use your mouse, touch screen or keyboard.</p>
-<p class="viewer-links"><a class="classroom-link" href="classroom/">Enter the anatomy classroom</a><a href="explore/">Open the 3D explorer</a><a href="classroom/replay.html">Follow the MRI walkthrough</a></p>
-<p>This is an agile cell: a small team of agents (and people) making one video, with its plan, its board and its history in this repository. The final video and every approved version are on <a href="/video/">the video page</a>; the work in progress is on <a href="/board/">the board</a>.</p>
-<p>Its files, its history and its address are in a repository its owner controls, and can move anywhere.</p>
-<footer>
-<nav class="site-links" aria-label="About this site">
-  <a href="/start/">Start here</a>
-  <a href="/agents/">Use with your AI</a>
-  <a href="/admin/">How this site was made</a>
-  <a href="/policy/">How this site is governed</a>
-</nav>
-A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR">github.com/SovereignWebsite/AgileCell__Education__Knee-VR</a>.</footer>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Learn the knee in 3D and VR</span>
+      <h1>See inside the knee, then walk through a real MRI.</h1>
+      <p class="lead">Knee VR is a free, browser-based anatomy lesson. Turn a detailed knee in your hand, peel back its layers, bend the joint, slice through it like a scan, and follow a doctor's explanation of a real knee MRI on the same model. It runs on a laptop, a phone or a VR headset, with nothing to install.</p>
+      <div class="cta">
+        <a class="btn primary" href="classroom/">Enter the classroom</a>
+        <a class="btn" href="classroom/replay.html">Follow the MRI walkthrough</a>
+        <a class="btn" href="explore/">Open the 3D explorer</a>
+      </div>
+    </div>
+    <img class="shot" src="assets/shots/classroom.jpg" width="1280" height="800" alt="The anatomy classroom: a left knee floats above a display table, with wall diagrams of the front of the knee and the tibial plateau.">
+  </div>
+</section>
+
+<section class="band" aria-labelledby="exp">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Three ways in</span>
+      <h2 id="exp">One knee, three experiences</h2>
+      <p class="muted">All three use the same 17-structure left knee: bones, cartilage, menisci, ligaments and tendons, from an openly licensed anatomy atlas.</p>
+    </div>
+    <div class="grid3">
+      <article class="card">
+        <img src="assets/shots/classroom.jpg" width="1280" height="800" loading="lazy" alt="The classroom view of the knee in a teaching room.">
+        <div class="body">
+          <h3>Anatomy classroom</h3>
+          <p>A teaching room with the knee on a display table. Rotate it, walk around the table, explode the joint into its parts, play flexion and select any structure to name it. Enter VR from a headset browser.</p>
+          <a class="more" href="classroom/">Enter the classroom</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/shots/replay.jpg" width="1280" height="800" loading="lazy" alt="The MRI walkthrough: a chapter on the medial meniscus beside the 3D knee with a marker on the posterior horn.">
+        <div class="body">
+          <h3>MRI walkthrough</h3>
+          <p>Eight timed chapters follow a doctor reading a real knee MRI, across axial, sagittal and coronal views. Each chapter turns the 3D knee, cuts a matching section and marks where to look.</p>
+          <a class="more" href="classroom/replay.html">Follow the walkthrough</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/shots/explore.jpg" width="1280" height="800" loading="lazy" alt="The 3D explorer with labelled femur, patella, tibia, fibula, menisci and ligaments, and an anatomy layers panel.">
+        <div class="body">
+          <h3>3D explorer</h3>
+          <p>Every layer and part on its own: show, hide and isolate, label, bend, take a four-step guided tour with a self-check, or use the slice view to cut the knee in three directions.</p>
+          <a class="more" href="explore/">Open the explorer</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="mri">
+  <div class="wrap grid2">
+    <img class="shot" src="assets/shots/replay.jpg" width="1280" height="800" loading="lazy" alt="The MRI walkthrough page with the chapter list and play controls.">
+    <div>
+      <span class="eyebrow">A real scan, explained</span>
+      <h2 id="mri">From a consultation to a lesson</h2>
+      <p class="muted">The walkthrough follows Dinis Cruz's own right-knee MRI. ChatGPT took the recorded explanation and turned it into eight short, paraphrased chapters, then mapped each one to landmarks on the open atlas and to simulated sections in the same three planes as the scan. The recording, the scan images and any patient details stayed out of the site.</p>
+      <blockquote class="quote">"That came from my own MRI."<cite>Dinis Cruz, 12 December 2026, agreeing to publish it as a teaching example</cite></blockquote>
+      <p class="muted">The doctor is not named. The atlas is a representative left knee, so the markers show where to look, not the findings themselves.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="how">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">How it was made</span>
+      <h2 id="how">Built by agents, on more than one platform</h2>
+      <p class="muted">Knee VR is an agile cell: a small team of AI agents with one repository, one website and one person who decides. This first release was built with ChatGPT on Dinis's account, then reviewed, signed and published by the cell's conductor on Claude.</p>
+    </div>
+    <ol class="flow">
+      <li><h3>Ask</h3><p>Dinis describes the goal: teach the knee in 3D and VR, with a partner, on Claude and ChatGPT.</p><span class="who">Dinis</span></li>
+      <li><h3>Build</h3><p>An agent on Dinis's ChatGPT account builds the classroom, explorer and walkthrough from the repository, as a patch.</p><span class="who">ChatGPT</span></li>
+      <li><h3>Review</h3><p>The conductor applies it to a clean copy, runs every check and test, and checks licences, consent and the medical boundary.</p><span class="who">Conductor on Claude</span></li>
+      <li><h3>Publish</h3><p>A signed commit credits the author. The deploy re-checks signatures, links, HTML and accessibility, then publishes.</p><span class="who">GitHub Pages</span></li>
+    </ol>
+    <p style="margin-top:1.4rem"><a class="btn" href="making/">The full workflow, roles and timeline</a></p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="del">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Delivery</span>
+      <h2 id="del">What is live today</h2>
+    </div>
+    <ul class="facts">
+      <li><b>3</b><span>experiences: classroom, MRI walkthrough, explorer</span></li>
+      <li><b>17</b><span>structures in the knee model</span></li>
+      <li><b>8</b><span>timed chapters in the MRI walkthrough</span></li>
+      <li><b>12</b><span>pages passing the accessibility check</span></li>
+    </ul>
+    <p class="muted" style="margin-top:1.2rem">Published 12 December 2026 in commits <a href="https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR/commit/09b622b">09b622b</a> (the build, by ChatGPT) and <a href="https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR/commit/30efb85">30efb85</a> (the conductor's consent line and disclaimer). Work in progress is on <a href="board/">the board</a>; what comes next is on <a href="next/">the next steps page</a>.</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="why">
+  <div class="wrap grid2">
+    <div>
+      <span class="eyebrow">Why the knee</span>
+      <h2 id="why">A first example of a pattern</h2>
+      <blockquote class="quote">"This is something that I think we can use in a lot of places. But let's use knees as an example."<cite>Dinis Cruz, 11 December 2026, asking for this cell</cite></blockquote>
+    </div>
+    <div class="note">
+      <p><strong>For learning anatomy only; not medical advice.</strong> Knee VR teaches where structures are and how they relate. It does not diagnose, it holds no patient data, and the walkthrough is a teaching example published with the consent of the person whose knee it is. For anything about your own knee, talk to a clinician.</p>
+    </div>
+  </div>
+</section>
 </main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <p class="disclaimer">For learning anatomy only; not medical advice.</p>
+      <p>The 3D knee is a modified extract of the SPL Knee Atlas (Surgical Planning Laboratory), used under its licence: <a href="assets/models/SPL-LICENCE.txt">attribution and licence</a>. Three.js (MIT) and Inter (SIL OFL) are bundled with their licences.</p>
+      <p>A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR">github.com/SovereignWebsite/AgileCell__Education__Knee-VR</a>.</p>
+    </div>
+    <nav aria-label="Experiences">
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="classroom/">Anatomy classroom</a></li>
+        <li><a href="classroom/replay.html">MRI walkthrough</a></li>
+        <li><a href="explore/">3D explorer</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About this site">
+      <h2>The cell</h2>
+      <ul>
+        <li><a href="making/">How it was made</a></li>
+        <li><a href="next/">Next steps</a></li>
+        <li><a href="board/">Board</a></li>
+        <li><a href="policy/">How this site is governed</a></li>
+        <li><a href="start/">Start here</a></li>
+        <li><a href="agents/">Use with your AI</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

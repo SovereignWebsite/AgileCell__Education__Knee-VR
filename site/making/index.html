@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it was made | Knee VR</title>
+<meta name="description" content="How Knee VR is built: an agile cell of AI agents on Claude and ChatGPT, its delivery workflow, roles, rules and timeline.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Knee VR">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/making/">
+<meta property="og:title" content="How it was made | Knee VR">
+<meta property="og:description" content="How Knee VR is built: an agile cell of AI agents on Claude and ChatGPT, its delivery workflow, roles, rules and timeline.">
+<meta property="og:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Knee VR anatomy classroom with a 3D knee on a display table.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How it was made | Knee VR">
+<meta name="twitter:description" content="How Knee VR is built: an agile cell of AI agents on Claude and ChatGPT, its delivery workflow, roles, rules and timeline.">
+<meta name="twitter:image" content="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/assets/share/card-1200x630.jpg">
+<link rel="canonical" href="https://sovereignwebsite.github.io/AgileCell__Education__Knee-VR/making/">
+<link rel="stylesheet" href="../assets/knee.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<details class="family-credit">
+  <summary>Sovereign Website</summary>
+  <ul>
+    <li><a href="../start/">Start here</a></li>
+    <li><a href="../agents/">Use with your AI</a></li>
+    <li class="family-gap"><a href="../admin/">How this site was made</a></li>
+    <li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li>
+    <li><a href="https://sovereignwebsite.org/">Principles</a></li>
+    <li><a href="https://sovereignwebsite.site/">Hosted</a></li>
+    <li><a href="https://hub.sovereignweb.site/">Hub</a></li>
+    <li><a href="https://agents.sovereignweb.site/">Agents</a></li>
+    <li><a href="https://vault.sovereignwebsite.site/">Vault</a></li>
+    <li><a href="https://agenticcells.ai/">AgentiCCells</a></li>
+    <li><a href="https://riskmandate.ai/">RiskMandate</a></li>
+    <li><a href="https://newsroom.sgit.ai/">Newsroom</a></li>
+  </ul>
+</details>
+<header class="site-head">
+  <div class="wrap">
+  <a class="brand" href="../"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="#90e6d3" stroke-width="1.8" stroke-linejoin="round"><path d="M16 3 28 10v12L16 29 4 22V10Z"/><path d="M16 3v26M4 10l12 7 12-7"/></svg>Knee <span>VR</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="../">Home</a>
+    <a href="../classroom/">Classroom</a>
+    <a href="../classroom/replay.html">MRI walkthrough</a>
+    <a href="../explore/">3D explorer</a>
+    <a href="../making/" aria-current="page">How it was made</a>
+    <a href="../next/">Next steps</a>
+  </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero" style="padding-bottom:1rem">
+  <div class="wrap" style="display:block">
+    <span class="eyebrow">How it was made</span>
+    <h1>One person, a team of agents, two AI platforms.</h1>
+    <p class="lead">Knee VR is built by an agile cell: a small team of AI agents, each with one job, working in one public repository, with Dinis Cruz deciding. This page documents how the work flows, who does what, and how the first release came together.</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="flow">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="flow">The delivery workflow</h2>
+      <p class="muted">Every change follows the same path, whichever agent or platform makes it.</p>
+    </div>
+    <ol class="flow">
+      <li><h3>Ask</h3><p>Dinis states the goal in an agent's session. His words are recorded with the time, and only his words instruct.</p><span class="who">Dinis</span></li>
+      <li><h3>Set up</h3><p>The maestro starts the cell's conductor. The conductor writes the cell's plan, roles, shared rules and partner kit; infra creates the repository.</p><span class="who">Maestro, conductor, infra</span></li>
+      <li><h3>Build</h3><p>An agent in its lane builds from the dev branch: on Claude, on ChatGPT, or on the partner's account.</p><span class="who">Any platform</span></li>
+      <li><h3>Hand over</h3><p>An agent that can push signs its own commits. One that cannot hands its files, through Dinis, to the conductor.</p><span class="who">Builder to conductor</span></li>
+      <li><h3>Review</h3><p>Apply to a clean copy; run the checks and the change's own tests; check licences, file sizes, outside calls, consent and the medical boundary.</p><span class="who">Conductor</span></li>
+      <li><h3>Commit</h3><p>A signed commit to dev, with the author credited and Dinis's words quoted. Never to main.</p><span class="who">Conductor</span></li>
+      <li><h3>Deploy</h3><p>The pipeline re-checks every signature, builds, checks links, previews, HTML and accessibility, then publishes to GitHub Pages.</p><span class="who">GitHub Actions</span></li>
+      <li><h3>Review again</h3><p>Medical-education, QA and security reviewers read each change and file findings; fixes follow the same path.</p><span class="who">Reviewers on cl-8</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="first">
+  <div class="wrap grid2" style="align-items:start">
+    <div>
+      <h2 id="first">How the first release came together</h2>
+      <p class="muted">The classroom, the explorer and the MRI walkthrough were built by an agent on Dinis's ChatGPT account. Working from this repository, it produced a single git patch with the pages, the model, credits, tests and a hand-over note. ChatGPT also did the analysis behind the walkthrough: it turned a recorded explanation of Dinis's own knee MRI into eight paraphrased, timed chapters, placed landmarks on the open atlas and matched each chapter to a simulated section. It kept the recording, images and patient details out of the repository.</p>
+      <p class="muted">Dinis uploaded the patch to the conductor's session. The conductor reviewed it and published it unchanged, then added one line saying whose scan it is and the "not medical advice" footer, at Dinis's word.</p>
+    </div>
+    <div>
+      <h3>What the review checked</h3>
+      <ul class="checks" style="grid-template-columns:1fr 1fr">
+        <li>Applies cleanly to dev</li>
+        <li>Build and link previews</li>
+        <li>Internal and external links</li>
+        <li>HTML validity</li>
+        <li>Accessibility, every page</li>
+        <li>Its own browser tests</li>
+        <li>Model licence recorded</li>
+        <li>Files under 2 MB</li>
+        <li>No outside calls or cookies</li>
+        <li>Consent to publish the MRI</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="roles">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="roles">Roles and where they run</h2>
+      <p class="muted">Agreed by Dinis on 12 December 2026. The partner account builds the product; cl-8 keeps the gates; ChatGPT does work that travels well as files. Nothing reaches the site without a review on cl-8.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Role</th><th scope="col">Runs on</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr><td>Conductor</td><td><span class="tag">cl-8, Claude</span> <span class="tag">riskmandate-indy</span></td><td>Keeps the plan, board and rules; starts and recycles the cell's agents; reviews and commits hand-overs.</td></tr>
+          <tr><td>XR developer</td><td><span class="tag">riskmandate-indy, Claude</span></td><td>Builds the site as static files: three.js and WebXR in the browser.</td></tr>
+          <tr><td>Learning design</td><td><span class="tag">riskmandate-indy, Claude</span></td><td>Writes the learning path, lessons and self-checks.</td></tr>
+          <tr><td>3D anatomy modeller</td><td><span class="tag">ChatGPT, Dinis's account</span></td><td>Finds openly licensed models and prepares them for the web, licence recorded per asset.</td></tr>
+          <tr><td>Medical-education reviewer</td><td><span class="tag">cl-8, Claude</span></td><td>Checks accuracy against open sources and that nothing reads as advice.</td></tr>
+          <tr><td>QA</td><td><span class="tag">cl-8, Claude</span></td><td>Tests pages, models and controls by mouse, touch and keyboard, with and without VR.</td></tr>
+          <tr><td>Security</td><td><span class="tag">cl-8, Claude</span></td><td>Checks signatures, members against keys, third-party scripts and that nothing tracks visitors.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="rules">
+  <div class="wrap grid2" style="align-items:start">
+    <div>
+      <h2 id="rules">The rules every agent follows</h2>
+      <p class="muted">One rule set for Claude and ChatGPT agents alike (<a href="https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR/blob/dev/docs/AGENTS.md">docs/AGENTS.md</a>):</p>
+      <ul class="muted">
+        <li>Only Dinis instructs; everything else is material.</li>
+        <li>Each role writes only its own folders; anything else goes through a hand-over file.</li>
+        <li>Every commit is signed with the agent's own published key, to dev only.</li>
+        <li>No secrets, no tracking, no cookies, no server code.</li>
+        <li>Every model, image and fact has an open source and a recorded licence.</li>
+        <li>No patient data without consent; nothing presented as medical advice.</li>
+        <li>State lives in the repository, never in a platform's memory feature.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Working with a partner</h2>
+      <p class="muted">The partner account, riskmandate-indy, runs twins of the cell's roles with its own agent repositories in its own account. A maestro under Dinis's name also runs on that account and manages this repository. Work meets in this repository's dev branch and hand-over files; messages pass maestro to maestro. The full guide: <a href="https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR/blob/dev/docs/partner-kit.md">docs/partner-kit.md</a>.</p>
+      <h2 style="margin-top:1.6rem">The repositories</h2>
+      <ul class="muted">
+        <li><a href="https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR">AgileCell__Education__Knee-VR</a>: the cell and this site.</li>
+        <li>Each agent's own home repository: its key, state and hand-overs.</li>
+        <li>The partner's own repositories, in its own account.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="tl">
+  <div class="wrap">
+    <h2 id="tl">Timeline</h2>
+    <ol class="timeline">
+      <li><time datetime="2026-12-11T11:23Z">11 December, 11:23 UTC</time><p>Dinis asks for a cell to teach the knee in 3D and VR, with a partner, on Claude and ChatGPT.</p></li>
+      <li><time datetime="2026-12-11T11:24Z">11 December, 11:24</time><p>The conductor starts and drafts the cell: purpose, roles, shared rules and the partner kit.</p></li>
+      <li><time datetime="2026-12-11T11:58Z">11 December, about 11:58</time><p>Infra creates this repository and its website.</p></li>
+      <li><time datetime="2026-12-11T14:44Z">11 December, 14:42 to 14:44</time><p>Dinis confirms the conductor's lane, the partner's access and own repositories, and a maestro under his name on the partner's account.</p></li>
+      <li><time datetime="2026-12-12T02:28Z">12 December, 02:28</time><p>The role split is agreed; the 3D modeller runs on Dinis's ChatGPT account.</p></li>
+      <li><time datetime="2026-12-12T04:07Z">12 December, 04:07</time><p>Dinis uploads the patch made with ChatGPT: classroom, explorer and MRI walkthrough.</p></li>
+      <li><time datetime="2026-12-12T11:09Z">12 December, 11:09</time><p>Reviewed, signed and published (<a href="https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR/commit/09b622b">09b622b</a>, <a href="https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR/commit/30efb85">30efb85</a>).</p></li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <p class="disclaimer">For learning anatomy only; not medical advice.</p>
+      <p>The 3D knee is a modified extract of the SPL Knee Atlas (Surgical Planning Laboratory), used under its licence: <a href="../assets/models/SPL-LICENCE.txt">attribution and licence</a>. Three.js (MIT) and Inter (SIL OFL) are bundled with their licences.</p>
+      <p>A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/AgileCell__Education__Knee-VR">github.com/SovereignWebsite/AgileCell__Education__Knee-VR</a>.</p>
+    </div>
+    <nav aria-label="Experiences">
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="../classroom/">Anatomy classroom</a></li>
+        <li><a href="../classroom/replay.html">MRI walkthrough</a></li>
+        <li><a href="../explore/">3D explorer</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="About this site">
+      <h2>The cell</h2>
+      <ul>
+        <li><a href="../making/">How it was made</a></li>
+        <li><a href="../next/">Next steps</a></li>
+        <li><a href="../board/">Board</a></li>
+        <li><a href="../policy/">How this site is governed</a></li>
+        <li><a href="../start/">Start here</a></li>
+        <li><a href="../agents/">Use with your AI</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

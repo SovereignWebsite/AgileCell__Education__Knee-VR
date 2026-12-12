@@ -54,6 +54,31 @@
       "id": "B11",
       "what": "Medical-education review of the MRI walkthrough wording (Dinis's own MRI, published with his consent)",
       "status": "todo"
+    },
+    {
+      "id": "B12",
+      "what": "Show the real MRI video in the walkthrough (Dinis's consent, 12 Dec); hosted as a Release or from the vault, not git",
+      "status": "todo"
+    },
+    {
+      "id": "B13",
+      "what": "Test VR on real headsets over HTTPS",
+      "status": "todo"
+    },
+    {
+      "id": "B14",
+      "what": "Own address knee-vr.education.cells.sovereignweb.site (infra)",
+      "status": "todo"
+    },
+    {
+      "id": "B15",
+      "what": "Reuse the pattern for other joints and topics",
+      "status": "todo"
+    },
+    {
+      "id": "B16",
+      "what": "The site as a proper website: home, How it was made, Next steps; workflows and next steps documented (Dinis, 12 Dec)",
+      "status": "done"
     }
   ]
 }
