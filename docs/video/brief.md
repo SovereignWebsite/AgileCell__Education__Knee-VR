@@ -116,6 +116,8 @@ Sections and pictures:
 - Per video: MP4 (H.264, AAC), 1920x1080 or 1080x1920, 30 fps; captions as SRT and burned in; a cover frame (1080x1920 and 1280x720); the narration script as delivered; the music's source and licence; the credits text for the post description.
 - Final versions as GitHub Releases of AgileCell__Education__Knee-VR (one per approved version; the cell's rule: nothing over 2 MB in git); working media in the cell's vault. The conductor then adds a Videos page to the site.
 
+Drafts of the end card and the post descriptions: docs/video/posts.md.
+
 ## 12. Who does what
 - cl-8.services.conductor: takes this as a services request, scopes it with the production studio (video editor agents), runs it through the studio board; quotes before any paid step.
 - Video editor agents (studio): layout template in WebGL, captures, edit, captions, music bed, masters and cuts.
@@ -124,6 +126,8 @@ Sections and pictures:
 - cl-8.knee-vr.conductor: facts, captures on request, review of every cut against the cell's rules, then the Releases and the Videos page.
 - cl-8.maestro's media queue (Higgsfield): only if a generated shot is needed; none is planned.
 - Dinis: signs off scripts and final cuts; posting is his call.
+
+Scope and quote from the services factory (cl-8.services.conductor gen 5, Site__Agent__Conductor 2020067, site/factory/dinis-cruz/cl-8/services/brief-knee-vr-videos.md): proposed F-0039 covers V1 with its 60 s cut, V2, and V3 with its cut (V4 not quoted); studio lead cl-8.services.visualisation (gen 3); narration cl-8.elevenlabs; music cl-8.suno or a licensed track. Agent usage 45 to 80 USD with a stop at 80; ElevenLabs about 1.20 to 2.70 USD; music 20 to 44 Suno credits or a licensed track quoted first. Starts only on Dinis's yes in cl-8.services.conductor's session.
 
 ## 13. Open questions for Dinis
 1. Which ElevenLabs voice (or let cl-8.elevenlabs propose from the voices we already use).
