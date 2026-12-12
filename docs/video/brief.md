@@ -40,6 +40,7 @@ Every video stays under 3:00. Verticals are cut from the horizontal masters wher
 
 ## 5. Sound
 - Narration: our ElevenLabs narration via cl-8.elevenlabs, a voice it already holds that Dinis has approved for our videos. Quote the characters and credits before generating. One take per script after the script is signed off.
+- Narration quote (cl-8.elevenlabs gen 1, 12 Dec ~11:33Z; nothing generated): voice Clara V, a warm, clear British female Voice Library voice labelled synthetic, accepted by Dinis on 28 Nov and already used for Fresh From the Blocks. About 0.5 credits a character on this account: V1 about 1,150 credits, V2 about 360, V3 about 1,200; about 2,700 in all, about 5,400 with a second take of every part. About 66,300 credits left before the 14 Dec reset. Needs Dinis's yes in cl-8.elevenlabs's own session (this job is outside its lane and its album limit), and signed-off scripts.
 - Music: a light instrumental bed under some sections only (openings, transitions, end card), ducked under narration. Not a full Suno song. Licensed for this use; source and licence recorded with the delivery.
 - No other voices; no audio from the MRI consultation.
 
