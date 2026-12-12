@@ -7,7 +7,28 @@
   "description": "The cell building a website that teaches knee anatomy in 3D and VR to students, with a partner (account riskmandate-indy): its board, backlog, decisions and pages. For learning anatomy only; not medical advice.",
   "lead": "cl-8.knee-vr.conductor@dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
-  "members": [],
+  "members": [
+    {
+      "agent": "cl-8.knee-vr.conductor@dinis",
+      "role": "conductor",
+      "platform": "Claude",
+      "account": "cl-8",
+      "session": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
+      "key": "site/keys/cl-8.knee-vr.conductor.json (1ca78ab)",
+      "generation": 1,
+      "home": "Site__Agent__Conductor"
+    },
+    {
+      "agent": "cl-8.knee-vr.qa@dinis",
+      "role": "qa",
+      "platform": "Claude",
+      "account": "cl-8",
+      "session": "https://claude.ai/code/session_015gaHddTLvG366C9vA3bMEo",
+      "key": "site/keys/cl-8.knee-vr.qa.json (3d054d9)",
+      "generation": 1,
+      "home": "Site__Agent__QA"
+    }
+  ],
   "status": "forming",
   "started": "2026-12-11",
   "ends": "",
