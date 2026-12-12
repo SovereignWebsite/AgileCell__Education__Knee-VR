@@ -90,8 +90,8 @@ Message: one person, a team of AI agents, two AI platforms, about a day from a s
 Facts for the timeline (UTC, from the cell's records):
 - 11 Dec 11:23: Dinis asks cl-8.maestro, by voice, for a cell to teach the knee in 3D and VR with a partner, on Claude and ChatGPT.
 - 11 Dec 11:24: the maestro starts cl-8.knee-vr.conductor on Claude; by about 11:30 its key is published and the cell is drafted (purpose, roles, shared rules for Claude and ChatGPT agents, a partner kit).
-- 11 Dec about 11:58: infra creates the repository and website from a signed request.
-- 11 Dec 11:29 to 12:00: the licence round: JML, cost and security reviewers check the conductor; JML passes the same morning.
+- 11 Dec about 11:58: infra creates the repository and website (an IaC request that Dinis merged, PR #10).
+- 11 Dec 11:29 to 12:00: the licence round opens: JML, cost and security reviewers check the conductor; the JML review passes within the hour (Dinis confirms the lane at 14:42; the other reviews were still open on 12 Dec).
 - 11 Dec 14:42 to 14:44: Dinis confirms the conductor's lane, the partner's access and its own repositories, and a maestro under his name on the partner's account.
 - 12 Dec 02:28: the role split is agreed: builders on the partner account, reviewers on cl-8, the 3D modeller on Dinis's ChatGPT account.
 - 12 Dec 04:07: Dinis uploads the patch built by an agent on his ChatGPT account: classroom, explorer, MRI walkthrough, tests and hand-over.
