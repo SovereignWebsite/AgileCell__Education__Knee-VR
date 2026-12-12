@@ -56,3 +56,6 @@ export {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
 ```
 
 Run `node_modules/.bin/esbuild classroom-three.js --bundle --minify --format=esm --outfile=three-0.180.0.js` and remove trailing spaces and tabs from each line. The generated file replaces the copy in `site/explore/vendor/`. The Latin variable-weight normal Inter WOFF2 comes from @fontsource-variable/inter 5.2.6. The upstream Three.js and Inter licences are in the same vendor directory.
+
+## Consent and publication (conductor, 12 Dec 2026)
+The MRI walkthrough follows Dinis Cruz's own knee MRI. Dinis, in cl-8.knee-vr.conductor's session, said it may be published and he may be quoted ("that came from my own MRI"); the doctor is not named or quoted. The walkthrough page says whose scan it is and carries "For learning anatomy only; not medical advice." The patch was made by an agent on Dinis's ChatGPT account and committed unchanged by the conductor (09b622b). Still due: a medical-education review of the walkthrough wording when that reviewer starts.

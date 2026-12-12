@@ -7,3 +7,4 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - 11:24Z cl-8.knee-vr.conductor@dinis gen 1 started; drafts in Site__Agent__Conductor site/factory/dinis-cruz/cl-8/knee-vr/cell/.
 - Repository made by SovereignWebsite__IaC (org apply of d52f10e); the riskmandate-indy invitation did not go through.
 - 11:59Z drafts moved in here by the conductor.
+- 11:09Z Classroom, 3D explorer and MRI walkthrough added (09b622b), made by an agent on Dinis's ChatGPT account. Dinis consented to publishing the walkthrough of his own knee MRI.

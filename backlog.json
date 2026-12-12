@@ -27,13 +27,13 @@
     },
     {
       "id": "B6",
-      "what": "First 3D viewer page: rotate, zoom, label parts (XR developer)",
-      "status": "todo"
+      "what": "First 3D viewer page: rotate, zoom, label parts (XR developer) (done: 09b622b, by ChatGPT on Dinis's account)",
+      "status": "done"
     },
     {
       "id": "B7",
-      "what": "Slice view like an MRI, made from the model (XR developer)",
-      "status": "todo"
+      "what": "Slice view like an MRI, made from the model (XR developer) (done: 09b622b, by ChatGPT on Dinis's account)",
+      "status": "done"
     },
     {
       "id": "B8",
@@ -48,6 +48,11 @@
     {
       "id": "B10",
       "what": "Maestro riskmandate-indy.maestro@dinis (Dinis's, controlled by us) on the riskmandate-indy account, also managing this repository: start prompt Site__Agent__Maestro site/factory/dinis-cruz/riskmandate-indy/START.md, for Dinis to paste there; joins cell.json once it has a key",
+      "status": "todo"
+    },
+    {
+      "id": "B11",
+      "what": "Medical-education review of the MRI walkthrough wording (Dinis's own MRI, published with his consent)",
       "status": "todo"
     }
   ]
