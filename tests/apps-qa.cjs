@@ -1,4 +1,4 @@
-// QA checks of the three apps (explorer, classroom, MRI walkthrough) that the cell's own tests do not cover:
+// QA checks of the four apps (explorer, classroom, MRI walkthrough, narrated lesson) that the cell's own tests do not cover:
 // time until each app is ready on a fast and a slow network, keyboard focus on every control, the VR button with and
 // without a WebXR device, the 2D fallback without WebGL 2, and fresh screenshots to compare with the articles' images.
 // Run from the repository root (needs network access to the live site; local runs need _site from .github/ci/build.mjs):
@@ -19,8 +19,25 @@ fs.mkdirSync(path.join(out, 'shots'), {recursive: true})
 const apps = [
   {name: 'explore', path: 'explore/', ready: async p => { await p.locator('.tag:visible').first().waitFor({timeout: 90000}) }},
   {name: 'classroom', path: 'classroom/', ready: async p => { await p.locator('#loading').waitFor({state: 'hidden', timeout: 90000}) }},
-  {name: 'replay', path: 'classroom/replay.html', ready: async p => { await p.locator('#replayLoading').waitFor({state: 'hidden', timeout: 90000}) }}
+  {name: 'replay', path: 'classroom/replay.html', ready: async p => { await p.locator('#replayLoading').waitFor({state: 'hidden', timeout: 90000}) }},
+  {name: 'guide', path: 'classroom/guide.html', ready: async p => { await p.locator('#guideLoading').waitFor({state: 'hidden', timeout: 90000}) }}
 ]
+
+// The narrated lesson: every cue's clip loads from narration/ under the sub-path and is no longer than its cue.
+async function narration(page) {
+  return page.evaluate(async () => {
+    const {scenes} = await import('./guide-script.js')
+    const two = i => String(i + 1).padStart(2, '0')
+    const rows = []
+    for (const [si, scene] of scenes.entries()) for (const [bi, beat] of scene.beats.entries()) {
+      const file = 'narration/' + two(si) + '-' + two(bi) + '.mp3'
+      const a = new Audio(file)
+      const seconds = await new Promise(done => { a.onloadedmetadata = () => done(a.duration); a.onerror = () => done(null); setTimeout(() => done(null), 20000) })
+      rows.push({file, cue: beat.seconds, clip: seconds === null ? null : Math.round(seconds * 10) / 10})
+    }
+    return rows
+  })
+}
 
 async function serve(context) {
   if (live) return
@@ -109,6 +126,10 @@ async function main() {
     const stops = await tabWalk(s.page)
     r.keyboard = {stops: stops.length, noName: stops.filter(x => !x.name).map(x => x.key), noVisibleFocus: stops.filter(x => !x.visibleFocus).map(x => x.key), offScreen: stops.filter(x => !x.onScreen).map(x => x.key)}
     r.desktop.errors = s.errors
+    if (app.name === 'guide') {
+      const rows = await narration(s.page)
+      r.narration = {clips: rows.length, missing: rows.filter(x => x.clip === null).map(x => x.file), longerThanCue: rows.filter(x => x.clip !== null && x.clip > x.cue).map(x => `${x.file} ${x.clip}s > ${x.cue}s`)}
+    }
     await s.context.close()
     // 2. Phone width with touch: timing, screenshot, sideways scroll.
     s = await open(browser, app, {phone: true})
@@ -123,7 +144,7 @@ async function main() {
     r.noWebGL2 = {readyMs: s.ready, errors: s.errors}
     await s.context.close()
     // 4. VR button: no WebXR, and a fake device that supports immersive-vr.
-    if (app.name !== 'replay') {
+    if (app.name === 'explore' || app.name === 'classroom') {
       const sel = app.name === 'explore' ? '#vr span' : '#vrLabel'
       s = await open(browser, app, {xr: false}); await s.page.waitForTimeout(800)
       const without = await s.page.innerText(sel); await s.context.close()
