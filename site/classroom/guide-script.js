@@ -98,7 +98,7 @@ export const glossary = {
   patella: { term: 'Patella', meaning: 'Your kneecap. You can feel this small bone at the front of your knee.' },
   femur: { term: 'Femur', meaning: 'The thighbone. Its lower end meets the kneecap and the shinbone.' },
   tibia: { term: 'Tibia', meaning: 'The shinbone. Its wide upper end forms the lower half of the knee joint.' },
-  apex: { term: 'Patellar articular apex', meaning: 'Here the doctor is pointing to the ridge on the joint-facing surface of the kneecap. You can see it in the cross-section looking up from the foot.' },
+  apex: { term: 'Patellar articular apex', meaning: 'Here the doctor is pointing to the ridge on the joint-facing surface of the kneecap. You can see it in the cross-section looking up from the foot. In anatomy books, the apex of the patella usually means its lower tip; here it means the ridge.' },
   cartilage: { term: 'Articular cartilage', meaning: 'The smooth covering on the ends of bones where they meet in a joint. It helps the surfaces glide over each other.' },
   subchondral: { term: 'Subchondral', meaning: 'In the bone just beneath the joint cartilage. This word tells you where a finding is.' },
   oedema: { term: 'Bone marrow oedema', meaning: 'An area inside bone with a fluid-like appearance on MRI. A bruise can cause this appearance, and so can other processes. The doctor interpreted this pattern as a response to load.' },
@@ -121,5 +121,8 @@ export const glossary = {
 export const sources = [
   { title: 'OpenStax · Knee joint anatomy', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints' },
   { title: 'Cleveland Clinic · Bone marrow oedema', url: 'https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema' },
+  { title: 'Wikipedia (CC BY-SA 4.0) · Patella', url: 'https://en.wikipedia.org/wiki/Patella' },
+  { title: 'Wikipedia (CC BY-SA 4.0) · Anterior cruciate ligament', url: 'https://en.wikipedia.org/wiki/Anterior_cruciate_ligament' },
+  { title: 'Wikipedia (CC BY-SA 4.0) · Trabecular (bone marrow) oedema', url: 'https://en.wikipedia.org/wiki/Bone_marrow_edema' },
   { title: 'Fritz, Chaudhari and Boutin (2020) · Preoperative MRI of Articular Cartilage in the Knee', url: 'https://pubmed.ncbi.nlm.nih.gov/33124010/' }
 ]

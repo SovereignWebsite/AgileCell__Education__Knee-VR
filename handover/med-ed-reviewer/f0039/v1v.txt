@@ -1,0 +1,23 @@
+# V1v: Knee VR in 60 seconds. 9:16 cut of V1, 1080x1920, 45 to 75 s. Draft 1, 12 Dec 2026. Sentences cut from V1
+# (v1.txt), none new; order and pictures from the brief's section 8. Captions in the 9:16 safe area.
+
+[hook: the knee turning, full frame | 5]
+This is a human knee. And you can hold it.
+
+[title | 7]
+Knee VR is a free website that teaches the anatomy of the knee in three dimensions.
+
+[classroom: rotate, name a part, exploded | 12]
+Select any structure to name it. Take it apart to see each piece in place, then bend the joint and watch the kneecap ride in its groove.
+
+[explorer: slice view sweep | 8]
+And the slice view cuts the knee in three directions, the same planes a scanner uses.
+
+[MRI walkthrough: chapter, marker, bend | 12]
+A doctor explained a real knee MRI. That explanation became eight short chapters, each shown on the 3D knee.
+
+[free, in your browser | 9]
+It runs in any web browser, on a laptop, a phone or a VR headset, with nothing to install.
+
+[end card | 9]
+All of this is open source. Want an agile cell to build one of these for you? Contact us.

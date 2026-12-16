@@ -1,0 +1,59 @@
+# V1: Knee VR, a tour of the website. 16:9, 1920x1080, under 3:00. Draft 1 for Dinis's sign-off, 12 Dec 2026,
+# cl-8.services.visualisation-2@dinis. Narration: the brief's draft (docs/video/brief.md section 7, cl-8.knee-vr.conductor),
+# kept word for word except the last line, taken from docs/video/posts.md ("Spoken"). Facts checked in the site's code:
+# 17 structures (explore/anatomy.js parts), 4-step tour with a self-check (anatomy.js tour; articles/explorer-tour),
+# three slice planes (explore/index.html), 8 MRI chapters (classroom/replay-steps.js), 6 articles (site/articles/),
+# "kissing lesions" (articles/mri-walkthrough-tour). One block per shot: [shot | seconds]; picture in the label.
+# Plain British English, about 145 words a minute. On screen too: "For learning anatomy only; not medical advice."
+# and the SPL Knee Atlas credit with its licence link (brief section 6).
+
+[hook: the knee turning, close | 6]
+This is a human knee. And you can hold it.
+
+[title: Knee VR, learn the knee in 3D and VR | 15]
+Knee VR is a free website that teaches the anatomy of the knee in three dimensions. It runs in any web browser, on a laptop, a phone or a VR headset, with nothing to install.
+
+[home page: the three experiences | 14]
+There are three ways in: an anatomy classroom, a 3D explorer, and a walkthrough of a real knee MRI. All three use the same model: seventeen structures from an open anatomy atlas.
+
+[classroom: rotate, posterior view | 12]
+The classroom puts the knee on a display table in a teaching room. Turn it, walk around the table, look from the front, the side or behind.
+
+[classroom: layers, the medial meniscus card | 10]
+Select any structure to name it. Here is the medial meniscus, the C-shaped pad that spreads the load across the joint.
+
+[classroom: exploded, then flexion | 10]
+Take it apart to see each piece in place, then bend the joint and watch the kneecap ride in its groove.
+
+[classroom: VR setup | 8]
+Open it in a headset and the same classroom becomes a room you can stand in.
+
+[explorer: labels, layers, exploded | 12]
+The 3D explorer is the workbench: every part on its own, labels, layers and an exploded view.
+
+[explorer: guided tour step 1 of 4 | 6]
+A four-step guided tour ends with a self-check.
+
+[explorer: slice view, axial then sagittal | 12]
+And the slice view cuts the knee in three directions, the same planes a scanner uses.
+
+[MRI walkthrough: chapter list | 12]
+Which brings us to the MRI walkthrough. A doctor explained a real knee MRI. That explanation became eight short chapters, each shown on the 3D knee.
+
+[MRI walkthrough: chapter 2 marker | 10]
+Each chapter turns the knee, cuts a matching section and marks where to look.
+
+[MRI walkthrough: chapter 6, the bend slider | 10]
+Bend the knee and see why the doctor called two opposing surfaces "kissing lesions".
+
+[quote card: whose knee | 10]
+The scan is the knee of Dinis Cruz, who started this project, and he chose to share it as a teaching example.
+
+[guided tour articles | 10]
+New here? Six short articles walk you through everything, with screenshots of exactly what you will see.
+
+[credits card | 9]
+The knee comes from the SPL Knee Atlas, used under its licence. Knee VR is for learning anatomy, not medical advice.
+
+[end card | 9]
+All of this is open source. Want an agile cell to build one of these for you? Contact us.

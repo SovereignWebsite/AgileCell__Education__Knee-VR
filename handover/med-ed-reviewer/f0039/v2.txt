@@ -1,0 +1,27 @@
+# V2: The anatomy classroom. 9:16, 1080x1920, 45 to 60 s. Draft 1, 12 Dec 2026. Narration: the brief's draft
+# (section 9), word for word; pictures in the order of the classroom tour article (site/articles/classroom-tour/).
+# The five layers named are the site's own (explore/anatomy.js layers).
+
+[hook: the knee above the table | 5]
+Imagine a teaching room with a human knee floating above the table.
+
+[rotate | 3]
+Turn it in your hand.
+
+[room, posterior view | 3]
+Walk around it.
+
+[layers | 6]
+Peel back the layers: bones, cartilage, menisci, ligaments, tendons.
+
+[select a part | 3]
+Touch any part to name it.
+
+[exploded, then flexion | 6]
+Pull the joint apart, then bend it and watch everything move together.
+
+[VR | 5]
+And in a VR headset, you are standing in the room.
+
+[end card | 14]
+Knee VR. Free, in your browser. For learning anatomy, not medical advice. Open source, and if you want one built for your subject, contact us.

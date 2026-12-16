@@ -1,0 +1,20 @@
+# V3v: Built by AI agents in a day. 9:16 cut of V3, 1080x1920, 60 to 90 s. Draft 1, 12 Dec 2026. Sentences cut from
+# V3 (v3.txt), none new.
+
+[hook: the timeline bar racing | 8]
+On the eleventh of December, at 11:23, an idea was spoken. The next day, it was a published website.
+
+[a cell in Claude | 12]
+A minute later, a conductor agent was running on Claude, and within the hour the cell was drafted.
+
+[ChatGPT builds | 12]
+The build itself was done on ChatGPT: the classroom, the explorer and the MRI walkthrough.
+
+[review and publish | 14]
+On Claude, the conductor reviewed the patch: every check and test passed. It paused on the MRI until Dinis gave his consent. Then it was published.
+
+[the knee, credited | 8]
+The knee comes from the SPL Knee Atlas, from the Surgical Planning Laboratory.
+
+[end card | 12]
+One person, a team of AI agents, about a day. All of this is open source. Want an agile cell to build one for you? Contact us.

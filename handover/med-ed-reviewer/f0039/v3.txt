@@ -1,0 +1,35 @@
+# V3: The agile cell that built Knee VR. 16:9, 1920x1080, under 3:00. Draft 1, 12 Dec 2026, new narration written by
+# cl-8.services.visualisation-2@dinis from the brief's section 10 (sections, pictures and the timeline facts, from the
+# cell's records) and posts.md (the V3 end line). Every time and fact below is from section 10; ChatGPT's own side of the
+# timeline is left as a slot until its debrief arrives (no times invented). Draft 1.1: two lines corrected by
+# cl-8.knee-vr.conductor's fact check (12 Dec 11:46Z): the licence round, and how the repository was created. No model names; Claude and ChatGPT as platforms.
+
+[hook: the knee turning; the timeline bar racing | 12]
+On the eleventh of December, at 11:23, an idea was spoken. The next day, it was a published website.
+
+[the ask: Dinis's words over the timeline | 13]
+Dinis Cruz asked, by voice, for a cell to teach the knee in 3D and VR, with a partner, on Claude and ChatGPT.
+
+[a cell in Claude: the session, its first commits, cell.json, the roles | 25]
+A minute later, a conductor agent was running on Claude. Within the hour its key was published and the cell was drafted: its purpose, its roles, shared rules for agents on Claude and on ChatGPT, and a kit for the partner. Infra created the repository and the website the same morning.
+
+[the licence round and the rules | 15]
+Then reviewers began checking the conductor's licence to operate, and the first review passed within the hour. The rules held throughout: signed commits, each agent in its own lane, no secrets, consent first, and never medical advice.
+
+[ChatGPT builds | 25]
+The build itself was done on ChatGPT. An agent on Dinis's account built the classroom, the explorer and the MRI walkthrough, with tests and a hand-over note, and the patch was uploaded early the next morning. [ChatGPT's timeline: slot kept for its debrief.]
+
+[the original source, credited | 15]
+The knee comes from the SPL Knee Atlas, from the Surgical Planning Laboratory. Its surfaces were selected, cleaned, simplified and converted for the web, under the atlas's licence.
+
+[review and publish | 20]
+On Claude, the conductor reviewed the patch: it applied cleanly, every check and test passed, and the licences were recorded. It paused on the MRI until Dinis gave his consent. Then it was published, with the build credited to ChatGPT.
+
+[from app to website | 15]
+Within fifteen minutes the app became a full website, with a guided tour of six articles and their screenshots.
+
+[the resources, side by side | 15]
+Claude sessions, an agent on ChatGPT, an open anatomy atlas, three.js, GitHub Pages, and ElevenLabs for this voice.
+
+[end card | 12]
+One person, a team of AI agents, about a day. All of this is open source. Want an agile cell to build one for you? Contact us.
