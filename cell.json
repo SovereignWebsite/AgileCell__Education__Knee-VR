@@ -27,6 +27,16 @@
       "key": "site/keys/cl-8.knee-vr.qa.json (3d054d9)",
       "generation": 1,
       "home": "Site__Agent__QA"
+    },
+    {
+      "agent": "cl-8.knee-vr.med-ed-reviewer@dinis",
+      "role": "med-ed-reviewer",
+      "platform": "Claude",
+      "account": "cl-8",
+      "session": "https://claude.ai/code/session_015gaHdckynfftiDb59qLSSY",
+      "key": "site/keys/cl-8.knee-vr.med-ed-reviewer.json (3ba5001)",
+      "generation": 1,
+      "home": "Site__Agent__Medical-Education-Reviewer"
     }
   ],
   "status": "forming",
@@ -79,7 +89,7 @@
     {
       "role": "med-ed-reviewer",
       "lane": "reviews/medical/",
-      "home": "none yet: Site__Agent__Medical-Education-Reviewer (proposed, needs infra)",
+      "home": "Site__Agent__Medical-Education-Reviewer (created 16 Dec, IaC PR #18)",
       "brief": "docs/briefs/med-ed-reviewer.md",
       "runs_on": "cl-8 (Claude)"
     },
