@@ -8,7 +8,7 @@ export const scenes = [
     clinical: 'The clinician opens the right-knee MRI in the axial plane and identifies the patella and femur. The teaching atlas shows a representative left knee.',
     terms: ['patella', 'femur', 'scanPlanes'],
     beats: [
-      { target: 'patella', seconds: 10, text: 'Start at the front of the knee. The small bone under the pointer is the patella, or kneecap. We’ll turn it to look behind it.' },
+      { target: 'patella', seconds: 10, text: 'Start at the front of the knee. The bone under the pointer is the patella, or kneecap. We’ll turn it to look behind it.' },
       { target: 'femur', seconds: 9, text: 'This larger bone is the femur, or thighbone. The back of the kneecap faces a groove in the lower end of this bone.' }
     ]
   },
@@ -54,7 +54,7 @@ export const scenes = [
     beats: [
       { target: 'ridge', seconds: 8, text: 'Let’s return to the back of the kneecap. Remember the change under its covering? Watch where this surface goes as the knee bends.' },
       { target: 'contact', seconds: 13, text: 'The kneecap engages the groove. The doctor called the changes on the two facing surfaces “kissing lesions”. He thought loading the knee while bent might be stressing both areas.' },
-      { target: 'contact', seconds: 9, text: 'He gave squats, lunges and some Pilates movements as examples of loaded bending. That was his explanation for the pattern seen on the scan.' }
+      { target: 'contact', seconds: 14, text: 'He gave squats, lunges and some Pilates movements as examples of loaded bending. That was his explanation for the pattern seen on the scan. This explains one person’s scan; it is not advice about exercise.' }
     ]
   },
   {
@@ -102,8 +102,8 @@ export const glossary = {
   cartilage: { term: 'Articular cartilage', meaning: 'The smooth covering on the ends of bones where they meet in a joint. It helps the surfaces glide over each other.' },
   subchondral: { term: 'Subchondral', meaning: 'In the bone just beneath the joint cartilage. This word tells you where a finding is.' },
   oedema: { term: 'Bone marrow oedema', meaning: 'An area inside bone with a fluid-like appearance on MRI. A bruise can cause this appearance, and so can other processes. The doctor interpreted this pattern as a response to load.' },
-  pain: { term: 'Oedema and pain', meaning: 'Oedema describes an MRI finding. It can accompany pain, and some people have it without symptoms. Your own experience tells the doctor how much it hurts.' },
-  fissure: { term: 'Chondral fissure', meaning: 'A narrow split in the smooth cartilage covering a bone. Here the doctor called it small. Its depth would be a separate measurement.' },
+  pain: { term: 'Oedema and pain', meaning: 'Oedema describes an MRI finding. It can accompany pain, and some people have it without symptoms. How much a knee hurts is something the person reports; it cannot be read from the scan.' },
+  fissure: { term: 'Chondral fissure', meaning: 'A narrow split in the smooth cartilage covering a bone. Here the doctor called it small.' },
   trochlea: { term: 'Femoral trochlea', meaning: 'The groove on the front of the lower thighbone. The kneecap moves along it as the knee bends and straightens.' },
   medial: { term: 'Medial', meaning: 'On the inner side of this knee, towards the other knee.' },
   lateral: { term: 'Lateral', meaning: 'On the outer side of this knee, away from the other knee.' },
@@ -121,5 +121,5 @@ export const glossary = {
 export const sources = [
   { title: 'OpenStax · Knee joint anatomy', url: 'https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints' },
   { title: 'Cleveland Clinic · Bone marrow oedema', url: 'https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema' },
-  { title: 'Fritz and colleagues · MRI of knee cartilage', url: 'https://pubmed.ncbi.nlm.nih.gov/33124010/' }
+  { title: 'Fritz, Chaudhari and Boutin (2020) · Preoperative MRI of Articular Cartilage in the Knee', url: 'https://pubmed.ncbi.nlm.nih.gov/33124010/' }
 ]

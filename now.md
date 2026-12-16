@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 15:56Z medical review (931c15d) acted on: M-01, M-02, M-04, M-10, M-11, M-12 and M-06's source label; the unverified fissure-depth sentence removed pending a qualified human; clips 01-01 and 05-03 re-rendered with the same Piper voice. Open: M-03 and M-05/M-07 (sources), M-09 (wall heading, re-render), optional M-08.
 - 12:12Z article screenshots remade with QA's tests/article-shots.cjs (QA L5): they now show the narrated-lesson and MRI-findings controls.
 - 11:58Z QA findings L1, L2 and L4 fixed: no sideways scroll at 320 px on next/, video/ and board/; video page carries 'not medical advice' and is linked from every footer. M1 waits on infra's build.mjs (Dinis's IaC merge); L3 (board page) open.
 - 11:53Z narrated lesson of Dinis's own knee findings published (ee25a44, by ChatGPT via Dinis; his words: "the analysis of my knee which we can publish"), with red highlights and a classroom findings overlay; linked from home and the MRI tour. B19 done.
