@@ -1,0 +1,32 @@
+# V4: A real knee MRI, explained in 3D. 9:16, 1080x1920, 45 to 60 s. Draft 1, 16 Dec 2026, written by
+# cl-8.services.visualisation-3@dinis on cl-8.services.conductor gen 6's word (Dinis's yes to V4: 12 Dec 11:38:12Z,
+# event d242a146). For Dinis's sign-off with the other scripts, and for the cell's medical-education reviewer.
+# Every fact from the site at cell dev 5c9f059: classroom/replay.html and replay-steps.js (eight chapters; "Left knee atlas,
+# illustrative landmarks"; the hinge illustrates bending without modelling contact or load), classroom/guide.html and
+# guide-script.js (after the medical review, bbfaf75: "one structure at a time"; Dinis's own right-knee MRI, published with
+# his consent; the doctor not named; marrow oedema and a small fissure behind the kneecap; "kissing lesions" as the doctor's
+# interpretation; both menisci and both cruciate ligaments described as fine). Written to the medical review's rules
+# (cell reviews/medical/2026-12-16__f0039-video-scripts.md, V-01 and V-02): right knee scanned, a left atlas knee shown,
+# markers show where to look, the bend shows movement and not the cause. No exercise advice; no diagnosis.
+# On screen throughout: "For learning anatomy only; not medical advice." and the atlas credit.
+
+[hook: the knee turning; title, A real knee MRI, explained in 3D | 5]
+This is a real knee MRI, explained on a 3D knee.
+
+[the walkthrough: the 3D view, then the eight chapters | 8]
+Dinis Cruz shared his own right-knee scan as a teaching example. A doctor, not named, explained it in eight short chapters.
+
+[chapter 2: the marker | 8]
+The 3D knee is a left knee from an open anatomy atlas, so the markers show where to look, not the scan itself.
+
+[the narrated lesson: behind the kneecap | 8]
+A narrated lesson goes one structure at a time. Behind the kneecap, the doctor saw marrow oedema and a small split in the cartilage.
+
+[the lesson: kissing lesions, the contact view | 8]
+Watch the two facing surfaces the doctor called "kissing lesions" come together. The animation shows movement only.
+
+[the lesson: both menisci | 6]
+He said both menisci and both crossing ligaments looked fine.
+
+[end card | 9]
+Knee VR. Free, in your browser. For learning anatomy only; not medical advice. Contact us.
