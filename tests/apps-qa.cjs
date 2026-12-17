@@ -67,7 +67,8 @@ async function open(browser, app, opts = {}) {
   if (opts.xr === true) await context.addInitScript(() => {
     const xr = new EventTarget()
     xr.isSessionSupported = async mode => mode === 'immersive-vr'
-    xr.requestSession = async () => { throw new Error('fake device: no session in this test') }
+    window.__xrRequests = []
+    xr.requestSession = async (mode, init) => { window.__xrRequests.push({mode, init: init ? Object.keys(init) : []}); throw new DOMException('fake device: no session in this test', 'NotSupportedError') }
     Object.defineProperty(navigator, 'xr', {value: xr, configurable: true})
   })
   if (opts.xr === false) await context.addInitScript(() => { Object.defineProperty(navigator, 'xr', {value: undefined, configurable: true}) })
@@ -149,7 +150,20 @@ async function main() {
       s = await open(browser, app, {xr: false}); await s.page.waitForTimeout(800)
       const without = await s.page.innerText(sel); await s.context.close()
       s = await open(browser, app, {xr: true}); await s.page.waitForTimeout(800)
-      const withDevice = await s.page.innerText(sel); r.xr = {withoutWebXR: without, withDevice, errors: s.errors}; await s.context.close()
+      const withDevice = await s.page.innerText(sel)
+      // Select Enter VR: the app must ask for an immersive-vr session, and survive the device refusing it.
+      await s.page.click(app.name === 'explore' ? '#vr' : '#vr')
+      await s.page.waitForTimeout(1500)
+      const requests = await s.page.evaluate(() => window.__xrRequests)
+      const afterRefusal = await s.page.innerText(sel)
+      const dialogOpen = await s.page.evaluate(() => [...document.querySelectorAll('dialog[open]')].map(d => d.id))
+      r.xr = {withoutWebXR: without, withDevice, requests, afterRefusal, dialogOpen, errors: s.errors}
+      await s.context.close()
+      // Native: in a secure context does this Chromium expose navigator.xr, and does it report a device?
+      s = await open(browser, app); await s.page.waitForTimeout(500)
+      r.xr.native = await s.page.evaluate(async () => ({secure: isSecureContext, hasXR: 'xr' in navigator && !!navigator.xr, immersiveVR: navigator.xr ? await navigator.xr.isSessionSupported('immersive-vr').catch(e => 'error: ' + e.name) : null}))
+      r.xr.nativeLabel = await s.page.innerText(sel)
+      await s.context.close()
     }
     // 5. Slow network, cold cache, live only.
     if (live) {
