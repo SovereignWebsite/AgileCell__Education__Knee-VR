@@ -1,4 +1,4 @@
-# V4: A real knee MRI, explained in 3D. 9:16, 1080x1920, 45 to 60 s. Draft 1, 16 Dec 2026, written by
+# V4: A real knee MRI, explained in 3D. 9:16, 1080x1920, 45 to 60 s. Draft 2, 16 Dec 2026 (draft 1 the same day), written by
 # cl-8.services.visualisation-3@dinis on cl-8.services.conductor gen 6's word (Dinis's yes to V4: 12 Dec 11:38:12Z,
 # event d242a146). For Dinis's sign-off with the other scripts, and for the cell's medical-education reviewer.
 # Every fact from the site at cell dev 5c9f059: classroom/replay.html and replay-steps.js (eight chapters; "Left knee atlas,
@@ -8,6 +8,8 @@
 # interpretation; both menisci and both cruciate ligaments described as fine). Written to the medical review's rules
 # (cell reviews/medical/2026-12-16__f0039-video-scripts.md, V-01 and V-02): right knee scanned, a left atlas knee shown,
 # markers show where to look, the bend shows movement and not the cause. No exercise advice; no diagnosis.
+# Draft 2 takes the cell's medical review of draft 1 (cell 17d705b, reviews/medical/2026-12-16__f0039-v4-script.md): V4-01
+# (the oedema is inside the bone at the back of the kneecap), V4-02 (the second surface named) and its note (the thighbone).
 # On screen throughout: "For learning anatomy only; not medical advice." and the atlas credit.
 
 [hook: the knee turning; title, A real knee MRI, explained in 3D | 5]
@@ -19,14 +21,14 @@ Dinis Cruz shared his own right-knee scan as a teaching example. A doctor, not n
 [chapter 2: the marker | 8]
 The 3D knee is a left knee from an open anatomy atlas, so the markers show where to look, not the scan itself.
 
-[the narrated lesson: behind the kneecap | 8]
-A narrated lesson goes one structure at a time. Behind the kneecap, the doctor saw marrow oedema and a small split in the cartilage.
+[the narrated lesson: the back of the kneecap | 10]
+A narrated lesson goes one structure at a time. At the back of the kneecap, the doctor saw marrow oedema inside the bone and a small split in its cartilage.
 
-[the lesson: kissing lesions, the contact view | 8]
-Watch the two facing surfaces the doctor called "kissing lesions" come together. The animation shows movement only.
+[the lesson: kissing lesions, the contact view | 9]
+Watch the back of the kneecap and the groove it faces, which the doctor called "kissing lesions", come together. The animation shows movement only.
 
-[the lesson: both menisci | 6]
-He said both menisci and both crossing ligaments looked fine.
+[the lesson: both menisci | 8]
+He also saw changes in the thighbone. He said both menisci and both crossing ligaments looked fine.
 
 [end card | 9]
 Knee VR. Free, in your browser. For learning anatomy only; not medical advice. Contact us.
